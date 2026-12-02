@@ -101577,6 +101577,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-06,19:05,Carrara,Gold Coast,19.11,Geelong,10.9,2026,1,Zeke Uwland,16,10,6,0,62
 2026-03-07,18:35,Gabba,Brisbane Lions,15.16,Western Bulldogs,16.15,2026,1,Bruce Reville,18,12,6,0,73
 2026-03-07,18:35,Gabba,Brisbane Lions,15.16,Western Bulldogs,16.15,2026,1,Cam Rayner,16,5,11,1,86
+2026-03-07,18:35,Gabba,Brisbane Lions,15.16,Western Bulldogs,16.15,2026,1,Charlie Cameron,15,13,2,4,87
 2026-03-07,18:35,Gabba,Brisbane Lions,15.16,Western Bulldogs,16.15,2026,1,Darcy Fort,11,9,2,1,71
 2026-03-07,18:35,Gabba,Brisbane Lions,15.16,Western Bulldogs,16.15,2026,1,Darcy Gardiner,7,7,0,0,89
 2026-03-07,18:35,Gabba,Brisbane Lions,15.16,Western Bulldogs,16.15,2026,1,Darcy Wilmot,23,18,5,0,87
@@ -101597,7 +101598,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-07,18:35,Gabba,Brisbane Lions,15.16,Western Bulldogs,16.15,2026,1,Will Ashcroft,30,16,14,0,83
 2026-03-07,18:35,Gabba,Brisbane Lions,15.16,Western Bulldogs,16.15,2026,1,Zac Bailey,18,8,10,1,88
 2026-03-07,18:35,Gabba,Brisbane Lions,15.16,Western Bulldogs,16.15,2026,1,Zane Zakostelsky,6,3,3,1,44
-2026-03-07,18:35,Gabba,Brisbane Lions,15.16,Western Bulldogs,16.15,2026,1,,15,13,2,4,87
 2026-03-07,18:35,Gabba,Western Bulldogs,16.15,Brisbane Lions,15.16,2026,1,Aaron Naughton,10,6,4,2,81
 2026-03-07,18:35,Gabba,Western Bulldogs,16.15,Brisbane Lions,15.16,2026,1,Arthur Jones,7,2,5,0,51
 2026-03-07,18:35,Gabba,Western Bulldogs,16.15,Brisbane Lions,15.16,2026,1,Bailey Dale,19,11,8,0,78
@@ -101740,6 +101740,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-12,19:30,M.C.G.,Richmond,9.17,Carlton,10.15,2026,2,Campbell Gray,2,1,1,0,32
 2026-03-12,19:30,M.C.G.,Richmond,9.17,Carlton,10.15,2026,2,Harry Armstrong,6,5,1,0,80
 2026-03-12,19:30,M.C.G.,Richmond,9.17,Carlton,10.15,2026,2,Hugo Ralphsmith,11,7,4,0,86
+2026-03-12,19:30,M.C.G.,Richmond,9.17,Carlton,10.15,2026,2,Jack Ross,23,9,14,0,75
 2026-03-12,19:30,M.C.G.,Richmond,9.17,Carlton,10.15,2026,2,Jacob Hopper,18,8,10,0,73
 2026-03-12,19:30,M.C.G.,Richmond,9.17,Carlton,10.15,2026,2,James Trezise,12,5,7,0,78
 2026-03-12,19:30,M.C.G.,Richmond,9.17,Carlton,10.15,2026,2,Jayden Short,29,23,6,1,83
@@ -101758,7 +101759,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-12,19:30,M.C.G.,Richmond,9.17,Carlton,10.15,2026,2,Tim Taranto,29,8,21,0,83
 2026-03-12,19:30,M.C.G.,Richmond,9.17,Carlton,10.15,2026,2,Toby Nankervis,21,9,12,0,76
 2026-03-12,19:30,M.C.G.,Richmond,9.17,Carlton,10.15,2026,2,Tom Lynch,12,11,1,2,94
-2026-03-12,19:30,M.C.G.,Richmond,9.17,Carlton,10.15,2026,2,,23,9,14,0,75
 2026-03-13,19:40,M.C.G.,Essendon,13.5,Hawthorn,21.19,2026,2,Andrew McGrath,21,8,13,0,82
 2026-03-13,19:40,M.C.G.,Essendon,13.5,Hawthorn,21.19,2026,2,Archie May,3,3,0,0,59
 2026-03-13,19:40,M.C.G.,Essendon,13.5,Hawthorn,21.19,2026,2,Archie Perkins,17,8,9,1,73
@@ -101945,6 +101945,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-14,19:35,M.C.G.,Collingwood,11.13,Adelaide,13.15,2026,2,Wil Parker,9,4,5,0,79
 2026-03-14,19:10,S.C.G.,Brisbane Lions,8.12,Sydney,15.14,2026,2,Bruce Reville,13,10,3,2,77
 2026-03-14,19:10,S.C.G.,Brisbane Lions,8.12,Sydney,15.14,2026,2,Cam Rayner,16,10,6,1,85
+2026-03-14,19:10,S.C.G.,Brisbane Lions,8.12,Sydney,15.14,2026,2,Charlie Cameron,12,10,2,2,80
 2026-03-14,19:10,S.C.G.,Brisbane Lions,8.12,Sydney,15.14,2026,2,Daniel Annable,13,10,3,0,60
 2026-03-14,19:10,S.C.G.,Brisbane Lions,8.12,Sydney,15.14,2026,2,Darcy Fort,18,13,5,0,73
 2026-03-14,19:10,S.C.G.,Brisbane Lions,8.12,Sydney,15.14,2026,2,Darcy Wilmot,24,21,3,0,88
@@ -101965,7 +101966,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-14,19:10,S.C.G.,Brisbane Lions,8.12,Sydney,15.14,2026,2,Ty Gallop,3,2,1,0,63
 2026-03-14,19:10,S.C.G.,Brisbane Lions,8.12,Sydney,15.14,2026,2,Will Ashcroft,21,9,12,0,81
 2026-03-14,19:10,S.C.G.,Brisbane Lions,8.12,Sydney,15.14,2026,2,Zane Zakostelsky,12,10,2,0,90
-2026-03-14,19:10,S.C.G.,Brisbane Lions,8.12,Sydney,15.14,2026,2,,12,10,2,2,80
 2026-03-14,19:10,S.C.G.,Sydney,15.14,Brisbane Lions,8.12,2026,2,Angus Sheldrick,25,10,15,0,68
 2026-03-14,19:10,S.C.G.,Sydney,15.14,Brisbane Lions,8.12,2026,2,Brodie Grundy,9,2,7,1,80
 2026-03-14,19:10,S.C.G.,Sydney,15.14,Brisbane Lions,8.12,2026,2,Callum Mills,22,9,13,0,76
@@ -102020,6 +102020,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-15,17:10,Carrara,West Coast,10.12,Gold Coast,20.11,2026,2,Elliot Yeo,17,9,8,2,57
 2026-03-15,17:10,Carrara,West Coast,10.12,Gold Coast,20.11,2026,2,Hamish Davis,14,11,3,0,80
 2026-03-15,17:10,Carrara,West Coast,10.12,Gold Coast,20.11,2026,2,Harley Reid,23,10,13,0,81
+2026-03-15,17:10,Carrara,West Coast,10.12,Gold Coast,20.11,2026,2,Jack Graham,19,10,9,0,78
 2026-03-15,17:10,Carrara,West Coast,10.12,Gold Coast,20.11,2026,2,Jacob Newton,9,4,5,1,79
 2026-03-15,17:10,Carrara,West Coast,10.12,Gold Coast,20.11,2026,2,Jake Waterman,11,11,0,3,87
 2026-03-15,17:10,Carrara,West Coast,10.12,Gold Coast,20.11,2026,2,Jamie Cripps,13,8,5,0,82
@@ -102034,7 +102035,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-15,17:10,Carrara,West Coast,10.12,Gold Coast,20.11,2026,2,Tom McCarthy,17,14,3,0,64
 2026-03-15,17:10,Carrara,West Coast,10.12,Gold Coast,20.11,2026,2,Tylar Young,16,10,6,0,81
 2026-03-15,17:10,Carrara,West Coast,10.12,Gold Coast,20.11,2026,2,Willem Duursma,14,6,8,0,80
-2026-03-15,17:10,Carrara,West Coast,10.12,Gold Coast,20.11,2026,2,,19,10,9,0,78
 2026-03-15,13:10,Docklands,North Melbourne,17.11,Port Adelaide,9.13,2026,2,Caleb Daniel,23,17,6,0,78
 2026-03-15,13:10,Docklands,North Melbourne,17.11,Port Adelaide,9.13,2026,2,Cameron Zurhaar,11,8,3,2,71
 2026-03-15,13:10,Docklands,North Melbourne,17.11,Port Adelaide,9.13,2026,2,Charlie Comben,18,13,5,1,93
@@ -102246,6 +102246,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-21,13:15,M.C.G.,Richmond,9.6,Gold Coast,19.14,2026,3,Dion Prestia,18,7,11,1,79
 2026-03-21,13:15,M.C.G.,Richmond,9.6,Gold Coast,19.14,2026,3,Harry Armstrong,4,3,1,1,87
 2026-03-21,13:15,M.C.G.,Richmond,9.6,Gold Coast,19.14,2026,3,Hugo Ralphsmith,17,9,8,1,84
+2026-03-21,13:15,M.C.G.,Richmond,9.6,Gold Coast,19.14,2026,3,Jack Ross,24,10,14,0,83
 2026-03-21,13:15,M.C.G.,Richmond,9.6,Gold Coast,19.14,2026,3,Jacob Hopper,26,11,15,0,82
 2026-03-21,13:15,M.C.G.,Richmond,9.6,Gold Coast,19.14,2026,3,James Trezise,7,3,4,0,90
 2026-03-21,13:15,M.C.G.,Richmond,9.6,Gold Coast,19.14,2026,3,Jayden Short,33,27,6,0,82
@@ -102264,7 +102265,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-21,13:15,M.C.G.,Richmond,9.6,Gold Coast,19.14,2026,3,Tom Brown,7,6,1,0,86
 2026-03-21,13:15,M.C.G.,Richmond,9.6,Gold Coast,19.14,2026,3,Tom Lynch,3,1,2,0,28
 2026-03-21,13:15,M.C.G.,Richmond,9.6,Gold Coast,19.14,2026,3,Tyler Sonsie,18,7,11,0,81
-2026-03-21,13:15,M.C.G.,Richmond,9.6,Gold Coast,19.14,2026,3,,24,10,14,0,83
 2026-03-21,16:35,Perth Stadium,Fremantle,17.16,Melbourne,10.10,2026,3,Alex Pearce,5,1,4,0,52
 2026-03-21,16:35,Perth Stadium,Fremantle,17.16,Melbourne,10.10,2026,3,Andrew Brayshaw,39,16,23,1,76
 2026-03-21,16:35,Perth Stadium,Fremantle,17.16,Melbourne,10.10,2026,3,Caleb Serong,16,8,8,1,79
@@ -102435,6 +102435,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-22,15:10,Perth Stadium,West Coast,17.9,North Melbourne,15.4,2026,3,Hamish Davis,18,9,9,0,88
 2026-03-22,15:10,Perth Stadium,West Coast,17.9,North Melbourne,15.4,2026,3,Harley Reid,30,15,15,0,85
 2026-03-22,15:10,Perth Stadium,West Coast,17.9,North Melbourne,15.4,2026,3,Harry Edwards,1,1,0,0,16
+2026-03-22,15:10,Perth Stadium,West Coast,17.9,North Melbourne,15.4,2026,3,Jack Graham,23,11,12,0,83
 2026-03-22,15:10,Perth Stadium,West Coast,17.9,North Melbourne,15.4,2026,3,Jacob Newton,6,4,2,0,71
 2026-03-22,15:10,Perth Stadium,West Coast,17.9,North Melbourne,15.4,2026,3,Jake Waterman,14,11,3,1,94
 2026-03-22,15:10,Perth Stadium,West Coast,17.9,North Melbourne,15.4,2026,3,Jamie Cripps,10,6,4,3,73
@@ -102448,7 +102449,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-22,15:10,Perth Stadium,West Coast,17.9,North Melbourne,15.4,2026,3,Tom McCarthy,18,12,6,0,84
 2026-03-22,15:10,Perth Stadium,West Coast,17.9,North Melbourne,15.4,2026,3,Tylar Young,8,6,2,0,80
 2026-03-22,15:10,Perth Stadium,West Coast,17.9,North Melbourne,15.4,2026,3,Willem Duursma,15,9,6,2,83
-2026-03-22,15:10,Perth Stadium,West Coast,17.9,North Melbourne,15.4,2026,3,,23,11,12,0,83
 2026-03-26,19:30,Kardinia Park,Adelaide,9.6,Geelong,9.14,2026,4,Alex Neal-Bullen,11,9,2,1,79
 2026-03-26,19:30,Kardinia Park,Adelaide,9.6,Geelong,9.14,2026,4,Ben Keays,15,7,8,0,90
 2026-03-26,19:30,Kardinia Park,Adelaide,9.6,Geelong,9.14,2026,4,Brayden Cook,21,13,8,0,87
@@ -102543,6 +102543,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-27,19:40,Docklands,Greater Western Sydney,7.12,Collingwood,13.9,2026,4,Xavier OHalloran,16,9,7,0,77
 2026-03-28,12:35,Docklands,Brisbane Lions,17.11,St Kilda,11.14,2026,4,Bruce Reville,20,12,8,0,72
 2026-03-28,12:35,Docklands,Brisbane Lions,17.11,St Kilda,11.14,2026,4,Cam Rayner,12,10,2,2,88
+2026-03-28,12:35,Docklands,Brisbane Lions,17.11,St Kilda,11.14,2026,4,Charlie Cameron,12,9,3,2,83
 2026-03-28,12:35,Docklands,Brisbane Lions,17.11,St Kilda,11.14,2026,4,Darcy Fort,13,6,7,0,68
 2026-03-28,12:35,Docklands,Brisbane Lions,17.11,St Kilda,11.14,2026,4,Darcy Gardiner,16,9,7,0,67
 2026-03-28,12:35,Docklands,Brisbane Lions,17.11,St Kilda,11.14,2026,4,Darcy Wilmot,15,11,4,0,84
@@ -102563,7 +102564,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-28,12:35,Docklands,Brisbane Lions,17.11,St Kilda,11.14,2026,4,Ty Gallop,6,4,2,0,87
 2026-03-28,12:35,Docklands,Brisbane Lions,17.11,St Kilda,11.14,2026,4,Will Ashcroft,31,16,15,0,82
 2026-03-28,12:35,Docklands,Brisbane Lions,17.11,St Kilda,11.14,2026,4,Zac Bailey,17,12,5,2,77
-2026-03-28,12:35,Docklands,Brisbane Lions,17.11,St Kilda,11.14,2026,4,,12,9,3,2,83
 2026-03-28,19:35,Docklands,Essendon,9.15,North Melbourne,12.9,2026,4,Andrew McGrath,22,13,9,0,85
 2026-03-28,19:35,Docklands,Essendon,9.15,North Melbourne,12.9,2026,4,Archer Day-Wicks,15,9,6,0,79
 2026-03-28,19:35,Docklands,Essendon,9.15,North Melbourne,12.9,2026,4,Archie May,7,4,3,0,53
@@ -102661,6 +102661,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-28,13:15,Perth Stadium,Richmond,6.7,Fremantle,13.25,2026,4,Dion Prestia,16,8,8,0,74
 2026-03-28,13:15,Perth Stadium,Richmond,6.7,Fremantle,13.25,2026,4,Harry Armstrong,0,0,0,0,45
 2026-03-28,13:15,Perth Stadium,Richmond,6.7,Fremantle,13.25,2026,4,Hugo Ralphsmith,14,4,10,0,88
+2026-03-28,13:15,Perth Stadium,Richmond,6.7,Fremantle,13.25,2026,4,Jack Ross,23,7,16,0,78
 2026-03-28,13:15,Perth Stadium,Richmond,6.7,Fremantle,13.25,2026,4,Jacob Hopper,20,5,15,0,82
 2026-03-28,13:15,Perth Stadium,Richmond,6.7,Fremantle,13.25,2026,4,Jasper Alger,3,1,2,0,31
 2026-03-28,13:15,Perth Stadium,Richmond,6.7,Fremantle,13.25,2026,4,Jayden Short,20,17,3,0,76
@@ -102678,7 +102679,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-28,13:15,Perth Stadium,Richmond,6.7,Fremantle,13.25,2026,4,Tim Taranto,24,7,17,2,85
 2026-03-28,13:15,Perth Stadium,Richmond,6.7,Fremantle,13.25,2026,4,Tom Brown,11,6,5,0,71
 2026-03-28,13:15,Perth Stadium,Richmond,6.7,Fremantle,13.25,2026,4,Tyler Sonsie,20,11,9,0,86
-2026-03-28,13:15,Perth Stadium,Richmond,6.7,Fremantle,13.25,2026,4,,23,7,16,0,78
 2026-03-29,12:00,Adelaide Oval,Port Adelaide,13.12,West Coast,13.14,2026,4,Aliir Aliir,12,8,4,0,100
 2026-03-29,12:00,Adelaide Oval,Port Adelaide,13.12,West Coast,13.14,2026,4,Corey Durdin,7,4,3,2,70
 2026-03-29,12:00,Adelaide Oval,Port Adelaide,13.12,West Coast,13.14,2026,4,Darcy Byrne-Jones,15,6,9,1,83
@@ -102711,6 +102711,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-29,12:00,Adelaide Oval,West Coast,13.14,Port Adelaide,13.12,2026,4,Hamish Davis,12,6,6,1,80
 2026-03-29,12:00,Adelaide Oval,West Coast,13.14,Port Adelaide,13.12,2026,4,Harley Reid,21,12,9,2,79
 2026-03-29,12:00,Adelaide Oval,West Coast,13.14,Port Adelaide,13.12,2026,4,Harry Schoenberg,13,8,5,0,84
+2026-03-29,12:00,Adelaide Oval,West Coast,13.14,Port Adelaide,13.12,2026,4,Jack Graham,13,10,3,1,72
 2026-03-29,12:00,Adelaide Oval,West Coast,13.14,Port Adelaide,13.12,2026,4,Jacob Newton,6,4,2,0,81
 2026-03-29,12:00,Adelaide Oval,West Coast,13.14,Port Adelaide,13.12,2026,4,Jake Waterman,13,10,3,4,85
 2026-03-29,12:00,Adelaide Oval,West Coast,13.14,Port Adelaide,13.12,2026,4,Jamie Cripps,10,7,3,1,83
@@ -102724,7 +102725,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-29,12:00,Adelaide Oval,West Coast,13.14,Port Adelaide,13.12,2026,4,Tom McCarthy,20,17,3,0,83
 2026-03-29,12:00,Adelaide Oval,West Coast,13.14,Port Adelaide,13.12,2026,4,Tylar Young,12,11,1,0,85
 2026-03-29,12:00,Adelaide Oval,West Coast,13.14,Port Adelaide,13.12,2026,4,Willem Duursma,20,13,7,1,78
-2026-03-29,12:00,Adelaide Oval,West Coast,13.14,Port Adelaide,13.12,2026,4,,13,10,3,1,72
 2026-03-29,15:15,M.C.G.,Carlton,11.11,Melbourne,15.10,2026,4,Ben Ainsworth,17,11,6,1,77
 2026-03-29,15:15,M.C.G.,Carlton,11.11,Melbourne,15.10,2026,4,Brodie Kemp,7,5,2,0,89
 2026-03-29,15:15,M.C.G.,Carlton,11.11,Melbourne,15.10,2026,4,Campbell Chesser,14,6,8,0,81
@@ -102773,6 +102773,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-03-29,15:15,M.C.G.,Melbourne,15.10,Carlton,11.11,2026,4,Xavier Lindsay,18,12,6,0,70
 2026-04-02,18:30,Gabba,Brisbane Lions,17.17,Collingwood,10.5,2026,5,Bruce Reville,15,13,2,1,69
 2026-04-02,18:30,Gabba,Brisbane Lions,17.17,Collingwood,10.5,2026,5,Cam Rayner,17,9,8,0,76
+2026-04-02,18:30,Gabba,Brisbane Lions,17.17,Collingwood,10.5,2026,5,Charlie Cameron,11,9,2,0,72
 2026-04-02,18:30,Gabba,Brisbane Lions,17.17,Collingwood,10.5,2026,5,Darcy Fort,13,5,8,0,54
 2026-04-02,18:30,Gabba,Brisbane Lions,17.17,Collingwood,10.5,2026,5,Darcy Wilmot,21,16,5,0,87
 2026-04-02,18:30,Gabba,Brisbane Lions,17.17,Collingwood,10.5,2026,5,Darragh Joyce,10,9,1,0,85
@@ -102793,7 +102794,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-02,18:30,Gabba,Brisbane Lions,17.17,Collingwood,10.5,2026,5,Ty Gallop,9,9,0,0,87
 2026-04-02,18:30,Gabba,Brisbane Lions,17.17,Collingwood,10.5,2026,5,Will Ashcroft,36,26,10,1,87
 2026-04-02,18:30,Gabba,Brisbane Lions,17.17,Collingwood,10.5,2026,5,Zac Bailey,25,17,8,2,87
-2026-04-02,18:30,Gabba,Brisbane Lions,17.17,Collingwood,10.5,2026,5,,11,9,2,0,72
 2026-04-02,18:30,Gabba,Collingwood,10.5,Brisbane Lions,17.17,2026,5,Beau McCreery,12,4,8,0,70
 2026-04-02,18:30,Gabba,Collingwood,10.5,Brisbane Lions,17.17,2026,5,Billy Frampton,6,5,1,0,100
 2026-04-02,18:30,Gabba,Collingwood,10.5,Brisbane Lions,17.17,2026,5,Brayden Maynard,24,16,8,0,85
@@ -102935,6 +102935,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-04,16:15,M.C.G.,Richmond,6.12,Port Adelaide,13.12,2026,5,Ben Miller,19,13,6,0,93
 2026-04-04,16:15,M.C.G.,Richmond,6.12,Port Adelaide,13.12,2026,5,Campbell Gray,14,8,6,0,74
 2026-04-04,16:15,M.C.G.,Richmond,6.12,Port Adelaide,13.12,2026,5,Dion Prestia,24,16,8,0,76
+2026-04-04,16:15,M.C.G.,Richmond,6.12,Port Adelaide,13.12,2026,5,Jack Ross,15,5,10,0,76
 2026-04-04,16:15,M.C.G.,Richmond,6.12,Port Adelaide,13.12,2026,5,Jacob Hopper,22,7,15,0,73
 2026-04-04,16:15,M.C.G.,Richmond,6.12,Port Adelaide,13.12,2026,5,Jayden Short,22,19,3,0,79
 2026-04-04,16:15,M.C.G.,Richmond,6.12,Port Adelaide,13.12,2026,5,Jonty Faull,6,3,3,0,85
@@ -102954,7 +102955,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-04,16:15,M.C.G.,Richmond,6.12,Port Adelaide,13.12,2026,5,Tim Taranto,20,6,14,0,74
 2026-04-04,16:15,M.C.G.,Richmond,6.12,Port Adelaide,13.12,2026,5,Tom Brown,10,7,3,0,73
 2026-04-04,16:15,M.C.G.,Richmond,6.12,Port Adelaide,13.12,2026,5,Tyler Sonsie,20,14,6,0,88
-2026-04-04,16:15,M.C.G.,Richmond,6.12,Port Adelaide,13.12,2026,5,,15,5,10,0,76
 2026-04-04,16:35,Perth Stadium,Sydney,24.19,West Coast,4.11,2026,5,Angus Sheldrick,25,11,14,0,62
 2026-04-04,16:35,Perth Stadium,Sydney,24.19,West Coast,4.11,2026,5,Brodie Grundy,28,13,15,1,85
 2026-04-04,16:35,Perth Stadium,Sydney,24.19,West Coast,4.11,2026,5,Callum Mills,18,10,8,0,74
@@ -102985,6 +102985,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-04,16:35,Perth Stadium,West Coast,4.11,Sydney,24.19,2026,5,Hamish Davis,13,7,6,0,80
 2026-04-04,16:35,Perth Stadium,West Coast,4.11,Sydney,24.19,2026,5,Harley Reid,17,8,9,0,82
 2026-04-04,16:35,Perth Stadium,West Coast,4.11,Sydney,24.19,2026,5,Harry Schoenberg,8,2,6,0,83
+2026-04-04,16:35,Perth Stadium,West Coast,4.11,Sydney,24.19,2026,5,Jack Graham,19,12,7,0,68
 2026-04-04,16:35,Perth Stadium,West Coast,4.11,Sydney,24.19,2026,5,Jake Waterman,7,6,1,1,86
 2026-04-04,16:35,Perth Stadium,West Coast,4.11,Sydney,24.19,2026,5,Jamie Cripps,9,3,6,0,83
 2026-04-04,16:35,Perth Stadium,West Coast,4.11,Sydney,24.19,2026,5,Jobe Shanahan,9,6,3,0,94
@@ -103000,7 +103001,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-04,16:35,Perth Stadium,West Coast,4.11,Sydney,24.19,2026,5,Tom McCarthy,19,15,4,0,79
 2026-04-04,16:35,Perth Stadium,West Coast,4.11,Sydney,24.19,2026,5,Tylar Young,8,7,1,0,90
 2026-04-04,16:35,Perth Stadium,West Coast,4.11,Sydney,24.19,2026,5,Willem Duursma,16,9,7,2,78
-2026-04-04,16:35,Perth Stadium,West Coast,4.11,Sydney,24.19,2026,5,,19,12,7,0,68
 2026-04-05,19:20,Docklands,Essendon,9.11,Western Bulldogs,14.15,2026,5,Andrew McGrath,23,10,13,0,80
 2026-04-05,19:20,Docklands,Essendon,9.11,Western Bulldogs,14.15,2026,5,Archer Day-Wicks,10,6,4,0,85
 2026-04-05,19:20,Docklands,Essendon,9.11,Western Bulldogs,14.15,2026,5,Archie May,6,5,1,2,75
@@ -103325,6 +103325,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-11,19:05,Adelaide Oval,Western Bulldogs,8.16,Hawthorn,15.14,2026,6,Sam Davidson,11,10,1,0,81
 2026-04-11,12:05,Barossa Park,Brisbane Lions,13.14,North Melbourne,9.12,2026,6,Bruce Reville,12,7,5,0,77
 2026-04-11,12:05,Barossa Park,Brisbane Lions,13.14,North Melbourne,9.12,2026,6,Cam Rayner,17,10,7,1,80
+2026-04-11,12:05,Barossa Park,Brisbane Lions,13.14,North Melbourne,9.12,2026,6,Charlie Cameron,9,8,1,1,79
 2026-04-11,12:05,Barossa Park,Brisbane Lions,13.14,North Melbourne,9.12,2026,6,Darcy Fort,4,3,1,0,59
 2026-04-11,12:05,Barossa Park,Brisbane Lions,13.14,North Melbourne,9.12,2026,6,Darcy Wilmot,14,9,5,0,89
 2026-04-11,12:05,Barossa Park,Brisbane Lions,13.14,North Melbourne,9.12,2026,6,Dayne Zorko,8,7,1,0,30
@@ -103345,7 +103346,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-11,12:05,Barossa Park,Brisbane Lions,13.14,North Melbourne,9.12,2026,6,Ty Gallop,6,6,0,0,83
 2026-04-11,12:05,Barossa Park,Brisbane Lions,13.14,North Melbourne,9.12,2026,6,Will Ashcroft,19,11,8,0,87
 2026-04-11,12:05,Barossa Park,Brisbane Lions,13.14,North Melbourne,9.12,2026,6,Zac Bailey,20,13,7,2,90
-2026-04-11,12:05,Barossa Park,Brisbane Lions,13.14,North Melbourne,9.12,2026,6,,9,8,1,1,79
 2026-04-11,12:05,Barossa Park,North Melbourne,9.12,Brisbane Lions,13.14,2026,6,Aidan Corr,11,9,2,0,74
 2026-04-11,12:05,Barossa Park,North Melbourne,9.12,Brisbane Lions,13.14,2026,6,Caleb Daniel,18,8,10,0,85
 2026-04-11,12:05,Barossa Park,North Melbourne,9.12,Brisbane Lions,13.14,2026,6,Callum Coleman-Jones,7,3,4,0,61
@@ -103487,6 +103487,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-12,14:45,Barossa Park,Richmond,11.9,Greater Western Sydney,20.11,2026,6,Ben Miller,15,12,3,0,94
 2026-04-12,14:45,Barossa Park,Richmond,11.9,Greater Western Sydney,20.11,2026,6,Campbell Gray,5,1,4,1,37
 2026-04-12,14:45,Barossa Park,Richmond,11.9,Greater Western Sydney,20.11,2026,6,Dion Prestia,20,8,12,0,78
+2026-04-12,14:45,Barossa Park,Richmond,11.9,Greater Western Sydney,20.11,2026,6,Jack Ross,19,9,10,0,81
 2026-04-12,14:45,Barossa Park,Richmond,11.9,Greater Western Sydney,20.11,2026,6,Jacob Hopper,26,12,14,0,71
 2026-04-12,14:45,Barossa Park,Richmond,11.9,Greater Western Sydney,20.11,2026,6,Jayden Short,23,18,5,0,83
 2026-04-12,14:45,Barossa Park,Richmond,11.9,Greater Western Sydney,20.11,2026,6,Jonty Faull,2,1,1,0,84
@@ -103506,7 +103507,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-12,14:45,Barossa Park,Richmond,11.9,Greater Western Sydney,20.11,2026,6,Tim Taranto,25,11,14,1,82
 2026-04-12,14:45,Barossa Park,Richmond,11.9,Greater Western Sydney,20.11,2026,6,Tom Brown,15,11,4,0,78
 2026-04-12,14:45,Barossa Park,Richmond,11.9,Greater Western Sydney,20.11,2026,6,Tyler Sonsie,17,12,5,0,81
-2026-04-12,14:45,Barossa Park,Richmond,11.9,Greater Western Sydney,20.11,2026,6,,19,9,10,0,81
 2026-04-12,12:00,Norwood Oval,Geelong,17.20,West Coast,11.10,2026,6,Bailey Smith,34,24,10,1,84
 2026-04-12,12:00,Norwood Oval,Geelong,17.20,West Coast,11.10,2026,6,Brad Close,10,8,2,2,79
 2026-04-12,12:00,Norwood Oval,Geelong,17.20,West Coast,11.10,2026,6,Connor OSullivan,19,14,5,0,91
@@ -103540,6 +103540,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-12,12:00,Norwood Oval,West Coast,11.10,Geelong,17.20,2026,6,Hamish Davis,17,10,7,0,77
 2026-04-12,12:00,Norwood Oval,West Coast,11.10,Geelong,17.20,2026,6,Harley Reid,22,10,12,1,83
 2026-04-12,12:00,Norwood Oval,West Coast,11.10,Geelong,17.20,2026,6,Harry Schoenberg,11,6,5,1,82
+2026-04-12,12:00,Norwood Oval,West Coast,11.10,Geelong,17.20,2026,6,Jack Graham,14,5,9,1,69
 2026-04-12,12:00,Norwood Oval,West Coast,11.10,Geelong,17.20,2026,6,Jake Waterman,12,10,2,1,86
 2026-04-12,12:00,Norwood Oval,West Coast,11.10,Geelong,17.20,2026,6,Jobe Shanahan,9,8,1,4,91
 2026-04-12,12:00,Norwood Oval,West Coast,11.10,Geelong,17.20,2026,6,Josh Lindsay,21,16,5,0,73
@@ -103552,7 +103553,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-12,12:00,Norwood Oval,West Coast,11.10,Geelong,17.20,2026,6,Tom McCarthy,28,24,4,0,78
 2026-04-12,12:00,Norwood Oval,West Coast,11.10,Geelong,17.20,2026,6,Tylar Young,12,8,4,0,83
 2026-04-12,12:00,Norwood Oval,West Coast,11.10,Geelong,17.20,2026,6,Willem Duursma,20,15,5,1,78
-2026-04-12,12:00,Norwood Oval,West Coast,11.10,Geelong,17.20,2026,6,,14,5,9,1,69
 2026-04-16,19:30,M.C.G.,Carlton,12.11,Collingwood,13.10,2026,7,Adam Cerra,22,11,11,0,72
 2026-04-16,19:30,M.C.G.,Carlton,12.11,Collingwood,13.10,2026,7,Ben Ainsworth,19,10,9,2,85
 2026-04-16,19:30,M.C.G.,Carlton,12.11,Collingwood,13.10,2026,7,Brodie Kemp,16,10,6,2,92
@@ -103856,6 +103856,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-19,13:10,Docklands,Richmond,7.13,North Melbourne,20.10,2026,7,Campbell Gray,6,5,1,0,85
 2026-04-19,13:10,Docklands,Richmond,7.13,North Melbourne,20.10,2026,7,Dion Prestia,22,8,14,0,76
 2026-04-19,13:10,Docklands,Richmond,7.13,North Melbourne,20.10,2026,7,Hugo Ralphsmith,12,9,3,0,93
+2026-04-19,13:10,Docklands,Richmond,7.13,North Melbourne,20.10,2026,7,Jack Ross,26,10,16,2,87
 2026-04-19,13:10,Docklands,Richmond,7.13,North Melbourne,20.10,2026,7,Jayden Short,26,19,7,0,86
 2026-04-19,13:10,Docklands,Richmond,7.13,North Melbourne,20.10,2026,7,Jonty Faull,5,3,2,0,94
 2026-04-19,13:10,Docklands,Richmond,7.13,North Melbourne,20.10,2026,7,Kane McAuliffe,23,13,10,0,74
@@ -103874,9 +103875,9 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-19,13:10,Docklands,Richmond,7.13,North Melbourne,20.10,2026,7,Steely Green,6,2,4,1,88
 2026-04-19,13:10,Docklands,Richmond,7.13,North Melbourne,20.10,2026,7,Tim Taranto,10,4,6,0,45
 2026-04-19,13:10,Docklands,Richmond,7.13,North Melbourne,20.10,2026,7,Tyler Sonsie,10,7,3,0,90
-2026-04-19,13:10,Docklands,Richmond,7.13,North Melbourne,20.10,2026,7,,26,10,16,2,87
 2026-04-19,15:15,M.C.G.,Brisbane Lions,15.12,Melbourne,16.8,2026,7,Bruce Reville,20,16,4,0,70
 2026-04-19,15:15,M.C.G.,Brisbane Lions,15.12,Melbourne,16.8,2026,7,Cam Rayner,11,8,3,2,88
+2026-04-19,15:15,M.C.G.,Brisbane Lions,15.12,Melbourne,16.8,2026,7,Charlie Cameron,14,12,2,3,85
 2026-04-19,15:15,M.C.G.,Brisbane Lions,15.12,Melbourne,16.8,2026,7,Darcy Wilmot,27,20,7,0,83
 2026-04-19,15:15,M.C.G.,Brisbane Lions,15.12,Melbourne,16.8,2026,7,Harris Andrews,22,14,8,0,96
 2026-04-19,15:15,M.C.G.,Brisbane Lions,15.12,Melbourne,16.8,2026,7,Hugh McCluggage,15,13,2,1,67
@@ -103897,7 +103898,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-19,15:15,M.C.G.,Brisbane Lions,15.12,Melbourne,16.8,2026,7,Will Ashcroft,26,15,11,1,86
 2026-04-19,15:15,M.C.G.,Brisbane Lions,15.12,Melbourne,16.8,2026,7,Zac Bailey,14,9,5,0,86
 2026-04-19,15:15,M.C.G.,Brisbane Lions,15.12,Melbourne,16.8,2026,7,Zane Zakostelsky,4,3,1,0,31
-2026-04-19,15:15,M.C.G.,Brisbane Lions,15.12,Melbourne,16.8,2026,7,,14,12,2,3,85
 2026-04-19,15:15,M.C.G.,Melbourne,16.8,Brisbane Lions,15.12,2026,7,Bailey Laurie,10,6,4,0,70
 2026-04-19,15:15,M.C.G.,Melbourne,16.8,Brisbane Lions,15.12,2026,7,Bayley Fritsch,15,8,7,2,85
 2026-04-19,15:15,M.C.G.,Melbourne,16.8,Brisbane Lions,15.12,2026,7,Blake Howes,15,8,7,0,85
@@ -104040,6 +104040,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-24,19:40,M.C.G.,Richmond,11.6,Melbourne,19.12,2026,8,Campbell Gray,6,5,1,0,84
 2026-04-24,19:40,M.C.G.,Richmond,11.6,Melbourne,19.12,2026,8,Dion Prestia,28,13,15,0,69
 2026-04-24,19:40,M.C.G.,Richmond,11.6,Melbourne,19.12,2026,8,Hugo Ralphsmith,17,8,9,1,87
+2026-04-24,19:40,M.C.G.,Richmond,11.6,Melbourne,19.12,2026,8,Jack Ross,27,4,23,0,80
 2026-04-24,19:40,M.C.G.,Richmond,11.6,Melbourne,19.12,2026,8,Jacob Hopper,22,8,14,0,67
 2026-04-24,19:40,M.C.G.,Richmond,11.6,Melbourne,19.12,2026,8,James Trezise,15,6,9,0,79
 2026-04-24,19:40,M.C.G.,Richmond,11.6,Melbourne,19.12,2026,8,Jonty Faull,4,1,3,1,91
@@ -104058,7 +104059,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-24,19:40,M.C.G.,Richmond,11.6,Melbourne,19.12,2026,8,Tom Brown,24,18,6,0,83
 2026-04-24,19:40,M.C.G.,Richmond,11.6,Melbourne,19.12,2026,8,Tom Burton,12,4,8,0,78
 2026-04-24,19:40,M.C.G.,Richmond,11.6,Melbourne,19.12,2026,8,Tom Lynch,10,7,3,1,77
-2026-04-24,19:40,M.C.G.,Richmond,11.6,Melbourne,19.12,2026,8,,27,4,23,0,80
 2026-04-25,18:05,Adelaide Oval,Geelong,10.5,Port Adelaide,13.17,2026,8,Bailey Smith,30,16,14,0,81
 2026-04-25,18:05,Adelaide Oval,Geelong,10.5,Port Adelaide,13.17,2026,8,Brad Close,6,3,3,1,85
 2026-04-25,18:05,Adelaide Oval,Geelong,10.5,Port Adelaide,13.17,2026,8,Connor OSullivan,21,10,11,0,92
@@ -104274,6 +104274,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-26,13:10,Docklands,West Coast,5.12,St Kilda,22.11,2026,8,Elliot Yeo,21,13,8,1,71
 2026-04-26,13:10,Docklands,West Coast,5.12,St Kilda,22.11,2026,8,Hamish Davis,12,3,9,0,81
 2026-04-26,13:10,Docklands,West Coast,5.12,St Kilda,22.11,2026,8,Harley Reid,27,8,19,1,77
+2026-04-26,13:10,Docklands,West Coast,5.12,St Kilda,22.11,2026,8,Jack Williams,5,1,4,0,90
 2026-04-26,13:10,Docklands,West Coast,5.12,St Kilda,22.11,2026,8,Jake Waterman,9,5,4,1,81
 2026-04-26,13:10,Docklands,West Coast,5.12,St Kilda,22.11,2026,8,Jobe Shanahan,10,4,6,1,86
 2026-04-26,13:10,Docklands,West Coast,5.12,St Kilda,22.11,2026,8,Josh Lindsay,31,20,11,0,73
@@ -104288,7 +104289,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-26,13:10,Docklands,West Coast,5.12,St Kilda,22.11,2026,8,Tom McCarthy,16,10,6,0,73
 2026-04-26,13:10,Docklands,West Coast,5.12,St Kilda,22.11,2026,8,Tylar Young,18,13,5,0,91
 2026-04-26,13:10,Docklands,West Coast,5.12,St Kilda,22.11,2026,8,Willem Duursma,25,21,4,0,79
-2026-04-26,13:10,Docklands,West Coast,5.12,St Kilda,22.11,2026,8,,5,1,4,0,90
 2026-04-26,15:15,Gabba,Adelaide,11.9,Brisbane Lions,19.13,2026,8,Ben Keays,16,5,11,1,83
 2026-04-26,15:15,Gabba,Adelaide,11.9,Brisbane Lions,19.13,2026,8,Brayden Cook,20,11,9,1,83
 2026-04-26,15:15,Gabba,Adelaide,11.9,Brisbane Lions,19.13,2026,8,Charlie Edwards,12,8,4,0,74
@@ -104314,6 +104314,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-26,15:15,Gabba,Adelaide,11.9,Brisbane Lions,19.13,2026,8,Zac Taylor,15,9,6,0,76
 2026-04-26,15:15,Gabba,Brisbane Lions,19.13,Adelaide,11.9,2026,8,Bruce Reville,7,5,2,0,65
 2026-04-26,15:15,Gabba,Brisbane Lions,19.13,Adelaide,11.9,2026,8,Cam Rayner,11,7,4,1,81
+2026-04-26,15:15,Gabba,Brisbane Lions,19.13,Adelaide,11.9,2026,8,Charlie Cameron,15,12,3,4,80
 2026-04-26,15:15,Gabba,Brisbane Lions,19.13,Adelaide,11.9,2026,8,Conor McKenna,11,8,3,2,75
 2026-04-26,15:15,Gabba,Brisbane Lions,19.13,Adelaide,11.9,2026,8,Darcy Fort,14,9,5,1,65
 2026-04-26,15:15,Gabba,Brisbane Lions,19.13,Adelaide,11.9,2026,8,Darcy Wilmot,21,15,6,0,83
@@ -104334,7 +104335,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-04-26,15:15,Gabba,Brisbane Lions,19.13,Adelaide,11.9,2026,8,Ty Gallop,12,12,0,0,90
 2026-04-26,15:15,Gabba,Brisbane Lions,19.13,Adelaide,11.9,2026,8,Will Ashcroft,36,23,13,1,83
 2026-04-26,15:15,Gabba,Brisbane Lions,19.13,Adelaide,11.9,2026,8,Zac Bailey,29,17,12,3,90
-2026-04-26,15:15,Gabba,Brisbane Lions,19.13,Adelaide,11.9,2026,8,,15,12,3,4,80
 2026-04-26,16:40,Manuka Oval,Greater Western Sydney,15.15,North Melbourne,14.14,2026,8,Aaron Cadman,10,8,2,3,92
 2026-04-26,16:40,Manuka Oval,Greater Western Sydney,15.15,North Melbourne,14.14,2026,8,Brent Daniels,21,12,9,1,75
 2026-04-26,16:40,Manuka Oval,Greater Western Sydney,15.15,North Melbourne,14.14,2026,8,Clayton Oliver,26,8,18,0,82
@@ -104521,6 +104521,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-01,19:30,Docklands,Western Bulldogs,15.12,Fremantle,17.12,2026,9,Will Lewis,11,5,6,2,63
 2026-05-02,12:35,Docklands,Brisbane Lions,22.11,Essendon,11.13,2026,9,Bruce Reville,17,14,3,1,73
 2026-05-02,12:35,Docklands,Brisbane Lions,22.11,Essendon,11.13,2026,9,Cam Rayner,19,8,11,2,82
+2026-05-02,12:35,Docklands,Brisbane Lions,22.11,Essendon,11.13,2026,9,Charlie Cameron,14,12,2,2,72
 2026-05-02,12:35,Docklands,Brisbane Lions,22.11,Essendon,11.13,2026,9,Cody Curtin,7,3,4,0,69
 2026-05-02,12:35,Docklands,Brisbane Lions,22.11,Essendon,11.13,2026,9,Conor McKenna,12,11,1,2,66
 2026-05-02,12:35,Docklands,Brisbane Lions,22.11,Essendon,11.13,2026,9,Darcy Fort,12,8,4,0,62
@@ -104541,7 +104542,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-02,12:35,Docklands,Brisbane Lions,22.11,Essendon,11.13,2026,9,Ty Gallop,9,8,1,0,68
 2026-05-02,12:35,Docklands,Brisbane Lions,22.11,Essendon,11.13,2026,9,Will Ashcroft,28,18,10,0,82
 2026-05-02,12:35,Docklands,Brisbane Lions,22.11,Essendon,11.13,2026,9,Zac Bailey,21,15,6,4,85
-2026-05-02,12:35,Docklands,Brisbane Lions,22.11,Essendon,11.13,2026,9,,14,12,2,2,72
 2026-05-02,19:35,Docklands,Carlton,9.15,St Kilda,16.12,2026,9,Adam Cerra,25,8,17,0,67
 2026-05-02,19:35,Docklands,Carlton,9.15,St Kilda,16.12,2026,9,Adam Saad,16,13,3,0,79
 2026-05-02,19:35,Docklands,Carlton,9.15,St Kilda,16.12,2026,9,Ben Ainsworth,22,13,9,2,82
@@ -104660,6 +104660,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-02,14:15,Perth Stadium,Richmond,15.9,West Coast,13.10,2026,9,Ben Miller,6,5,1,0,97
 2026-05-02,14:15,Perth Stadium,Richmond,15.9,West Coast,13.10,2026,9,Campbell Gray,9,7,2,0,91
 2026-05-02,14:15,Perth Stadium,Richmond,15.9,West Coast,13.10,2026,9,Dion Prestia,0,0,0,0,5
+2026-05-02,14:15,Perth Stadium,Richmond,15.9,West Coast,13.10,2026,9,Jack Ross,29,8,21,0,86
 2026-05-02,14:15,Perth Stadium,Richmond,15.9,West Coast,13.10,2026,9,Jacob Hopper,20,10,10,0,74
 2026-05-02,14:15,Perth Stadium,Richmond,15.9,West Coast,13.10,2026,9,James Trezise,18,11,7,0,77
 2026-05-02,14:15,Perth Stadium,Richmond,15.9,West Coast,13.10,2026,9,Jayden Short,23,16,7,0,85
@@ -104679,7 +104680,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-02,14:15,Perth Stadium,Richmond,15.9,West Coast,13.10,2026,9,Tom Burton,15,8,7,0,80
 2026-05-02,14:15,Perth Stadium,Richmond,15.9,West Coast,13.10,2026,9,Tom Lynch,13,9,4,1,85
 2026-05-02,14:15,Perth Stadium,Richmond,15.9,West Coast,13.10,2026,9,Tyler Sonsie,16,9,7,1,83
-2026-05-02,14:15,Perth Stadium,Richmond,15.9,West Coast,13.10,2026,9,,29,8,21,0,86
 2026-05-02,14:15,Perth Stadium,West Coast,13.10,Richmond,15.9,2026,9,Bailey Williams,12,6,6,1,76
 2026-05-02,14:15,Perth Stadium,West Coast,13.10,Richmond,15.9,2026,9,Brady Hough,12,7,5,0,80
 2026-05-02,14:15,Perth Stadium,West Coast,13.10,Richmond,15.9,2026,9,Cooper Duff-Tytler,11,4,7,0,65
@@ -104889,6 +104889,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-08,19:40,Adelaide Oval,Western Bulldogs,10.14,Port Adelaide,10.12,2026,10,Will Lewis,9,5,4,2,81
 2026-05-08,19:30,Gabba,Brisbane Lions,14.16,Carlton,13.11,2026,10,Bruce Reville,24,15,9,0,73
 2026-05-08,19:30,Gabba,Brisbane Lions,14.16,Carlton,13.11,2026,10,Cam Rayner,13,6,7,0,87
+2026-05-08,19:30,Gabba,Brisbane Lions,14.16,Carlton,13.11,2026,10,Charlie Cameron,8,6,2,2,86
 2026-05-08,19:30,Gabba,Brisbane Lions,14.16,Carlton,13.11,2026,10,Cody Curtin,6,2,4,0,67
 2026-05-08,19:30,Gabba,Brisbane Lions,14.16,Carlton,13.11,2026,10,Conor McKenna,12,9,3,0,69
 2026-05-08,19:30,Gabba,Brisbane Lions,14.16,Carlton,13.11,2026,10,Darcy Fort,12,7,5,1,60
@@ -104909,7 +104910,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-08,19:30,Gabba,Brisbane Lions,14.16,Carlton,13.11,2026,10,Sam Draper,8,3,5,1,74
 2026-05-08,19:30,Gabba,Brisbane Lions,14.16,Carlton,13.11,2026,10,Will Ashcroft,23,11,12,0,82
 2026-05-08,19:30,Gabba,Brisbane Lions,14.16,Carlton,13.11,2026,10,Zac Bailey,14,9,5,0,84
-2026-05-08,19:30,Gabba,Brisbane Lions,14.16,Carlton,13.11,2026,10,,8,6,2,2,86
 2026-05-08,19:30,Gabba,Carlton,13.11,Brisbane Lions,14.16,2026,10,Adam Cerra,23,12,11,0,76
 2026-05-08,19:30,Gabba,Carlton,13.11,Brisbane Lions,14.16,2026,10,Adam Saad,16,9,7,0,82
 2026-05-08,19:30,Gabba,Carlton,13.11,Brisbane Lions,14.16,2026,10,Ben Ainsworth,21,13,8,2,79
@@ -105188,6 +105188,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-10,15:15,M.C.G.,Adelaide,14.14,Richmond,9.7,2026,10,Zac Taylor,15,10,5,0,67
 2026-05-10,15:15,M.C.G.,Richmond,9.7,Adelaide,14.14,2026,10,Ben Miller,18,13,5,0,93
 2026-05-10,15:15,M.C.G.,Richmond,9.7,Adelaide,14.14,2026,10,Campbell Gray,9,8,1,0,87
+2026-05-10,15:15,M.C.G.,Richmond,9.7,Adelaide,14.14,2026,10,Jack Ross,26,8,18,0,86
 2026-05-10,15:15,M.C.G.,Richmond,9.7,Adelaide,14.14,2026,10,Jacob Hopper,23,13,10,0,80
 2026-05-10,15:15,M.C.G.,Richmond,9.7,Adelaide,14.14,2026,10,James Trezise,18,12,6,0,76
 2026-05-10,15:15,M.C.G.,Richmond,9.7,Adelaide,14.14,2026,10,Jayden Short,26,15,11,0,83
@@ -105208,9 +105209,9 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-10,15:15,M.C.G.,Richmond,9.7,Adelaide,14.14,2026,10,Tom Burton,9,5,4,0,78
 2026-05-10,15:15,M.C.G.,Richmond,9.7,Adelaide,14.14,2026,10,Tom Lynch,14,8,6,3,83
 2026-05-10,15:15,M.C.G.,Richmond,9.7,Adelaide,14.14,2026,10,Tyler Sonsie,13,8,5,1,89
-2026-05-10,15:15,M.C.G.,Richmond,9.7,Adelaide,14.14,2026,10,,26,8,18,0,86
 2026-05-14,19:30,Gabba,Brisbane Lions,11.10,Geelong,17.15,2026,11,Bruce Reville,17,10,7,0,87
 2026-05-14,19:30,Gabba,Brisbane Lions,11.10,Geelong,17.15,2026,11,Cam Rayner,17,10,7,1,73
+2026-05-14,19:30,Gabba,Brisbane Lions,11.10,Geelong,17.15,2026,11,Charlie Cameron,14,12,2,3,76
 2026-05-14,19:30,Gabba,Brisbane Lions,11.10,Geelong,17.15,2026,11,Cody Curtin,6,1,5,1,67
 2026-05-14,19:30,Gabba,Brisbane Lions,11.10,Geelong,17.15,2026,11,Conor McKenna,11,11,0,1,76
 2026-05-14,19:30,Gabba,Brisbane Lions,11.10,Geelong,17.15,2026,11,Darcy Fort,16,9,7,0,58
@@ -105231,7 +105232,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-14,19:30,Gabba,Brisbane Lions,11.10,Geelong,17.15,2026,11,Sam Marshall,12,5,7,0,71
 2026-05-14,19:30,Gabba,Brisbane Lions,11.10,Geelong,17.15,2026,11,Will Ashcroft,24,14,10,0,83
 2026-05-14,19:30,Gabba,Brisbane Lions,11.10,Geelong,17.15,2026,11,Zac Bailey,18,13,5,1,82
-2026-05-14,19:30,Gabba,Brisbane Lions,11.10,Geelong,17.15,2026,11,,14,12,2,3,76
 2026-05-14,19:30,Gabba,Geelong,17.15,Brisbane Lions,11.10,2026,11,Bailey Smith,34,21,13,2,86
 2026-05-14,19:30,Gabba,Geelong,17.15,Brisbane Lions,11.10,2026,11,Brad Close,8,5,3,1,73
 2026-05-14,19:30,Gabba,Geelong,17.15,Brisbane Lions,11.10,2026,11,Connor OSullivan,15,7,8,0,96
@@ -105487,6 +105487,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-16,16:15,M.C.G.,Melbourne,18.12,Hawthorn,12.9,2026,11,Trent Rivers,21,12,9,0,60
 2026-05-17,15:15,Docklands,Richmond,11.7,St Kilda,16.13,2026,11,Ben Miller,22,19,3,0,100
 2026-05-17,15:15,Docklands,Richmond,11.7,St Kilda,16.13,2026,11,Campbell Gray,5,2,3,0,27
+2026-05-17,15:15,Docklands,Richmond,11.7,St Kilda,16.13,2026,11,Jack Ross,23,11,12,1,85
 2026-05-17,15:15,Docklands,Richmond,11.7,St Kilda,16.13,2026,11,Jacob Hopper,18,9,9,0,78
 2026-05-17,15:15,Docklands,Richmond,11.7,St Kilda,16.13,2026,11,James Trezise,24,17,7,0,84
 2026-05-17,15:15,Docklands,Richmond,11.7,St Kilda,16.13,2026,11,Jayden Short,25,16,9,0,89
@@ -105507,7 +105508,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-17,15:15,Docklands,Richmond,11.7,St Kilda,16.13,2026,11,Tom Burton,9,2,7,0,83
 2026-05-17,15:15,Docklands,Richmond,11.7,St Kilda,16.13,2026,11,Tom Lynch,5,4,1,2,80
 2026-05-17,15:15,Docklands,Richmond,11.7,St Kilda,16.13,2026,11,Tyler Sonsie,14,6,8,0,81
-2026-05-17,15:15,Docklands,Richmond,11.7,St Kilda,16.13,2026,11,,23,11,12,1,85
 2026-05-17,15:15,Docklands,St Kilda,16.13,Richmond,11.7,2026,11,Anthony Caminiti,6,5,1,2,90
 2026-05-17,15:15,Docklands,St Kilda,16.13,Richmond,11.7,2026,11,Bradley Hill,13,9,4,0,79
 2026-05-17,15:15,Docklands,St Kilda,16.13,Richmond,11.7,2026,11,Callum Wilkie,25,20,5,0,94
@@ -105607,6 +105607,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-17,16:15,Perth Stadium,West Coast,13.10,Greater Western Sydney,10.11,2026,11,Harley Reid,34,20,14,2,78
 2026-05-17,16:15,Perth Stadium,West Coast,13.10,Greater Western Sydney,10.11,2026,11,Harvey Johnston,6,1,5,1,71
 2026-05-17,16:15,Perth Stadium,West Coast,13.10,Greater Western Sydney,10.11,2026,11,Jack Hutchinson,6,4,2,2,69
+2026-05-17,16:15,Perth Stadium,West Coast,13.10,Greater Western Sydney,10.11,2026,11,Jack Williams,8,4,4,0,73
 2026-05-17,16:15,Perth Stadium,West Coast,13.10,Greater Western Sydney,10.11,2026,11,Jake Waterman,8,7,1,3,93
 2026-05-17,16:15,Perth Stadium,West Coast,13.10,Greater Western Sydney,10.11,2026,11,Jobe Shanahan,8,7,1,1,87
 2026-05-17,16:15,Perth Stadium,West Coast,13.10,Greater Western Sydney,10.11,2026,11,Josh Lindsay,19,17,2,0,74
@@ -105622,7 +105623,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-17,16:15,Perth Stadium,West Coast,13.10,Greater Western Sydney,10.11,2026,11,Tom McCarthy,13,12,1,0,80
 2026-05-17,16:15,Perth Stadium,West Coast,13.10,Greater Western Sydney,10.11,2026,11,Tylar Young,14,12,2,0,94
 2026-05-17,16:15,Perth Stadium,West Coast,13.10,Greater Western Sydney,10.11,2026,11,Willem Duursma,15,7,8,0,74
-2026-05-17,16:15,Perth Stadium,West Coast,13.10,Greater Western Sydney,10.11,2026,11,,8,4,4,0,73
 2026-05-21,19:30,York Park,Adelaide,9.12,Hawthorn,10.15,2026,12,Alex Neal-Bullen,26,12,14,0,89
 2026-05-21,19:30,York Park,Adelaide,9.12,Hawthorn,10.15,2026,12,Ben Keays,11,8,3,0,87
 2026-05-21,19:30,York Park,Adelaide,9.12,Hawthorn,10.15,2026,12,Brayden Cook,10,7,3,0,74
@@ -105693,6 +105693,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-22,19:45,M.C.G.,Essendon,7.14,Richmond,10.14,2026,12,Zach Merrett,36,18,18,1,88
 2026-05-22,19:45,M.C.G.,Essendon,7.14,Richmond,10.14,2026,12,Zach Reid,13,11,2,0,88
 2026-05-22,19:45,M.C.G.,Richmond,10.14,Essendon,7.14,2026,12,Ben Miller,17,16,1,0,100
+2026-05-22,19:45,M.C.G.,Richmond,10.14,Essendon,7.14,2026,12,Jack Ross,24,8,16,1,82
 2026-05-22,19:45,M.C.G.,Richmond,10.14,Essendon,7.14,2026,12,Jacob Hopper,20,10,10,0,73
 2026-05-22,19:45,M.C.G.,Richmond,10.14,Essendon,7.14,2026,12,James Trezise,19,10,9,0,79
 2026-05-22,19:45,M.C.G.,Richmond,10.14,Essendon,7.14,2026,12,Jasper Alger,10,4,6,0,72
@@ -105714,7 +105715,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-22,19:45,M.C.G.,Richmond,10.14,Essendon,7.14,2026,12,Tom Burton,8,3,5,0,68
 2026-05-22,19:45,M.C.G.,Richmond,10.14,Essendon,7.14,2026,12,Tom Lynch,10,8,2,2,89
 2026-05-22,19:45,M.C.G.,Richmond,10.14,Essendon,7.14,2026,12,Tyler Sonsie,22,13,9,0,86
-2026-05-22,19:45,M.C.G.,Richmond,10.14,Essendon,7.14,2026,12,,24,8,16,1,82
 2026-05-22,18:30,Perth Stadium,Fremantle,16.8,St Kilda,11.8,2026,12,Andrew Brayshaw,25,9,16,0,80
 2026-05-22,18:30,Perth Stadium,Fremantle,16.8,St Kilda,11.8,2026,12,Brennan Cox,20,15,5,0,84
 2026-05-22,18:30,Perth Stadium,Fremantle,16.8,St Kilda,11.8,2026,12,Chris Scerri,8,2,6,0,65
@@ -105929,6 +105929,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-23,16:35,M.C.G.,West Coast,12.10,Collingwood,13.14,2026,12,Hamish Davis,23,10,13,0,81
 2026-05-23,16:35,M.C.G.,West Coast,12.10,Collingwood,13.14,2026,12,Harley Reid,20,10,10,0,85
 2026-05-23,16:35,M.C.G.,West Coast,12.10,Collingwood,13.14,2026,12,Harvey Johnston,13,9,4,1,64
+2026-05-23,16:35,M.C.G.,West Coast,12.10,Collingwood,13.14,2026,12,Jack Williams,21,7,14,0,69
 2026-05-23,16:35,M.C.G.,West Coast,12.10,Collingwood,13.14,2026,12,Jake Waterman,10,6,4,1,88
 2026-05-23,16:35,M.C.G.,West Coast,12.10,Collingwood,13.14,2026,12,Jobe Shanahan,11,5,6,2,92
 2026-05-23,16:35,M.C.G.,West Coast,12.10,Collingwood,13.14,2026,12,Josh Lindsay,20,16,4,0,63
@@ -105944,7 +105945,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-23,16:35,M.C.G.,West Coast,12.10,Collingwood,13.14,2026,12,Tom McCarthy,30,17,13,0,80
 2026-05-23,16:35,M.C.G.,West Coast,12.10,Collingwood,13.14,2026,12,Tylar Young,13,8,5,0,94
 2026-05-23,16:35,M.C.G.,West Coast,12.10,Collingwood,13.14,2026,12,Willem Duursma,17,13,4,0,76
-2026-05-23,16:35,M.C.G.,West Coast,12.10,Collingwood,13.14,2026,12,,21,7,14,0,69
 2026-05-24,15:15,Docklands,Melbourne,13.12,Western Bulldogs,14.9,2026,12,Bailey Laurie,9,6,3,1,61
 2026-05-24,15:15,Docklands,Melbourne,13.12,Western Bulldogs,14.9,2026,12,Bayley Fritsch,7,5,2,0,84
 2026-05-24,15:15,Docklands,Melbourne,13.12,Western Bulldogs,14.9,2026,12,Blake Howes,16,9,7,0,80
@@ -105993,6 +105993,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-24,15:15,Docklands,Western Bulldogs,14.9,Melbourne,13.12,2026,12,Will Lewis,11,9,2,1,80
 2026-05-24,12:30,Sydney Showground,Brisbane Lions,13.10,Greater Western Sydney,26.10,2026,12,Bruce Reville,11,6,5,0,68
 2026-05-24,12:30,Sydney Showground,Brisbane Lions,13.10,Greater Western Sydney,26.10,2026,12,Cam Rayner,17,13,4,3,80
+2026-05-24,12:30,Sydney Showground,Brisbane Lions,13.10,Greater Western Sydney,26.10,2026,12,Charlie Cameron,11,8,3,2,82
 2026-05-24,12:30,Sydney Showground,Brisbane Lions,13.10,Greater Western Sydney,26.10,2026,12,Conor McKenna,12,7,5,2,77
 2026-05-24,12:30,Sydney Showground,Brisbane Lions,13.10,Greater Western Sydney,26.10,2026,12,Darcy Fort,12,7,5,0,75
 2026-05-24,12:30,Sydney Showground,Brisbane Lions,13.10,Greater Western Sydney,26.10,2026,12,Darcy Gardiner,15,8,7,0,82
@@ -106013,7 +106014,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-24,12:30,Sydney Showground,Brisbane Lions,13.10,Greater Western Sydney,26.10,2026,12,Will Ashcroft,21,11,10,0,82
 2026-05-24,12:30,Sydney Showground,Brisbane Lions,13.10,Greater Western Sydney,26.10,2026,12,Will McLachlan,4,2,2,1,51
 2026-05-24,12:30,Sydney Showground,Brisbane Lions,13.10,Greater Western Sydney,26.10,2026,12,Zac Bailey,17,11,6,0,81
-2026-05-24,12:30,Sydney Showground,Brisbane Lions,13.10,Greater Western Sydney,26.10,2026,12,,11,8,3,2,82
 2026-05-24,12:30,Sydney Showground,Greater Western Sydney,26.10,Brisbane Lions,13.10,2026,12,Aaron Cadman,14,8,6,3,91
 2026-05-24,12:30,Sydney Showground,Greater Western Sydney,26.10,Brisbane Lions,13.10,2026,12,Brent Daniels,24,16,8,2,75
 2026-05-24,12:30,Sydney Showground,Greater Western Sydney,26.10,Brisbane Lions,13.10,2026,12,Callum Brown,18,13,5,2,73
@@ -106177,6 +106177,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-30,19:35,Docklands,Western Bulldogs,14.13,Collingwood,13.15,2026,13,Will Lewis,10,7,3,3,81
 2026-05-30,16:15,Gabba,Brisbane Lions,10.18,Fremantle,15.13,2026,13,Bruce Reville,12,7,5,0,81
 2026-05-30,16:15,Gabba,Brisbane Lions,10.18,Fremantle,15.13,2026,13,Cam Rayner,7,5,2,0,81
+2026-05-30,16:15,Gabba,Brisbane Lions,10.18,Fremantle,15.13,2026,13,Charlie Cameron,10,8,2,2,79
 2026-05-30,16:15,Gabba,Brisbane Lions,10.18,Fremantle,15.13,2026,13,Cody Curtin,7,5,2,1,72
 2026-05-30,16:15,Gabba,Brisbane Lions,10.18,Fremantle,15.13,2026,13,Conor McKenna,11,6,5,0,79
 2026-05-30,16:15,Gabba,Brisbane Lions,10.18,Fremantle,15.13,2026,13,Darcy Fort,8,4,4,0,65
@@ -106197,7 +106198,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-30,16:15,Gabba,Brisbane Lions,10.18,Fremantle,15.13,2026,13,Ty Gallop,8,5,3,0,95
 2026-05-30,16:15,Gabba,Brisbane Lions,10.18,Fremantle,15.13,2026,13,Will Ashcroft,22,12,10,2,85
 2026-05-30,16:15,Gabba,Brisbane Lions,10.18,Fremantle,15.13,2026,13,Zac Bailey,30,21,9,1,83
-2026-05-30,16:15,Gabba,Brisbane Lions,10.18,Fremantle,15.13,2026,13,,10,8,2,2,79
 2026-05-30,16:15,Gabba,Fremantle,15.13,Brisbane Lions,10.18,2026,13,Alex Pearce,9,6,3,0,72
 2026-05-30,16:15,Gabba,Fremantle,15.13,Brisbane Lions,10.18,2026,13,Andrew Brayshaw,24,8,16,0,77
 2026-05-30,16:15,Gabba,Fremantle,15.13,Brisbane Lions,10.18,2026,13,Brennan Cox,7,0,7,0,37
@@ -106223,6 +106223,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-30,16:15,Gabba,Fremantle,15.13,Brisbane Lions,10.18,2026,13,Shai Bolton,21,9,12,0,83
 2026-05-30,13:15,S.C.G.,Richmond,8.8,Sydney,25.20,2026,13,Ben Miller,11,8,3,0,100
 2026-05-30,13:15,S.C.G.,Richmond,8.8,Sydney,25.20,2026,13,Dion Prestia,20,11,9,0,69
+2026-05-30,13:15,S.C.G.,Richmond,8.8,Sydney,25.20,2026,13,Jack Ross,18,7,11,0,69
 2026-05-30,13:15,S.C.G.,Richmond,8.8,Sydney,25.20,2026,13,Jacob Hopper,25,12,13,0,69
 2026-05-30,13:15,S.C.G.,Richmond,8.8,Sydney,25.20,2026,13,James Trezise,15,7,8,0,78
 2026-05-30,13:15,S.C.G.,Richmond,8.8,Sydney,25.20,2026,13,Jasper Alger,6,5,1,3,71
@@ -106243,7 +106244,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-30,13:15,S.C.G.,Richmond,8.8,Sydney,25.20,2026,13,Steely Green,14,10,4,0,84
 2026-05-30,13:15,S.C.G.,Richmond,8.8,Sydney,25.20,2026,13,Tim Taranto,24,9,15,0,82
 2026-05-30,13:15,S.C.G.,Richmond,8.8,Sydney,25.20,2026,13,Tyler Sonsie,16,7,9,1,83
-2026-05-30,13:15,S.C.G.,Richmond,8.8,Sydney,25.20,2026,13,,18,7,11,0,69
 2026-05-30,13:15,S.C.G.,Sydney,25.20,Richmond,8.8,2026,13,Angus Sheldrick,30,7,23,0,67
 2026-05-30,13:15,S.C.G.,Sydney,25.20,Richmond,8.8,2026,13,Caiden Cleary,18,6,12,0,86
 2026-05-30,13:15,S.C.G.,Sydney,25.20,Richmond,8.8,2026,13,Chad Warner,32,20,12,3,76
@@ -106297,6 +106297,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-31,17:20,Perth Stadium,West Coast,12.13,Essendon,8.7,2026,13,Hamish Davis,15,9,6,0,78
 2026-05-31,17:20,Perth Stadium,West Coast,12.13,Essendon,8.7,2026,13,Harley Reid,24,10,14,1,80
 2026-05-31,17:20,Perth Stadium,West Coast,12.13,Essendon,8.7,2026,13,Harvey Johnston,8,5,3,1,76
+2026-05-31,17:20,Perth Stadium,West Coast,12.13,Essendon,8.7,2026,13,Jack Williams,7,3,4,0,81
 2026-05-31,17:20,Perth Stadium,West Coast,12.13,Essendon,8.7,2026,13,Jake Waterman,16,14,2,3,85
 2026-05-31,17:20,Perth Stadium,West Coast,12.13,Essendon,8.7,2026,13,Jobe Shanahan,6,5,1,1,82
 2026-05-31,17:20,Perth Stadium,West Coast,12.13,Essendon,8.7,2026,13,Josh Lindsay,19,13,6,0,69
@@ -106312,7 +106313,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-05-31,17:20,Perth Stadium,West Coast,12.13,Essendon,8.7,2026,13,Tom McCarthy,26,17,9,1,80
 2026-05-31,17:20,Perth Stadium,West Coast,12.13,Essendon,8.7,2026,13,Tylar Young,26,15,11,0,91
 2026-05-31,17:20,Perth Stadium,West Coast,12.13,Essendon,8.7,2026,13,Willem Duursma,25,15,10,1,72
-2026-05-31,17:20,Perth Stadium,West Coast,12.13,Essendon,8.7,2026,13,,7,3,4,0,81
 2026-05-31,14:45,Traeger Park,Greater Western Sydney,19.5,Melbourne,9.16,2026,13,Aaron Cadman,9,8,1,1,94
 2026-05-31,14:45,Traeger Park,Greater Western Sydney,19.5,Melbourne,9.16,2026,13,Brent Daniels,18,9,9,0,73
 2026-05-31,14:45,Traeger Park,Greater Western Sydney,19.5,Melbourne,9.16,2026,13,Callum Brown,12,11,1,3,70
@@ -106453,6 +106453,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-06-05,19:40,M.C.G.,Western Bulldogs,12.5,Hawthorn,9.17,2026,14,Will Lewis,4,3,1,1,81
 2026-06-06,17:15,Carrara,Brisbane Lions,15.16,Gold Coast,11.9,2026,14,Bruce Reville,16,11,5,0,71
 2026-06-06,17:15,Carrara,Brisbane Lions,15.16,Gold Coast,11.9,2026,14,Cam Rayner,14,8,6,0,80
+2026-06-06,17:15,Carrara,Brisbane Lions,15.16,Gold Coast,11.9,2026,14,Charlie Cameron,18,14,4,2,76
 2026-06-06,17:15,Carrara,Brisbane Lions,15.16,Gold Coast,11.9,2026,14,Conor McKenna,8,5,3,1,77
 2026-06-06,17:15,Carrara,Brisbane Lions,15.16,Gold Coast,11.9,2026,14,Darcy Fort,12,9,3,1,67
 2026-06-06,17:15,Carrara,Brisbane Lions,15.16,Gold Coast,11.9,2026,14,Darcy Gardiner,6,3,3,0,87
@@ -106473,7 +106474,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-06-06,17:15,Carrara,Brisbane Lions,15.16,Gold Coast,11.9,2026,14,Ty Gallop,6,4,2,1,73
 2026-06-06,17:15,Carrara,Brisbane Lions,15.16,Gold Coast,11.9,2026,14,Will Ashcroft,22,14,8,0,78
 2026-06-06,17:15,Carrara,Brisbane Lions,15.16,Gold Coast,11.9,2026,14,Zac Bailey,24,13,11,0,80
-2026-06-06,17:15,Carrara,Brisbane Lions,15.16,Gold Coast,11.9,2026,14,,18,14,4,2,76
 2026-06-06,17:15,Carrara,Gold Coast,11.9,Brisbane Lions,15.16,2026,14,Bailey Humphrey,12,6,6,0,77
 2026-06-06,17:15,Carrara,Gold Coast,11.9,Brisbane Lions,15.16,2026,14,Ben King,8,6,2,4,91
 2026-06-06,17:15,Carrara,Gold Coast,11.9,Brisbane Lions,15.16,2026,14,Ben Long,13,7,6,2,75
@@ -106959,6 +106959,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-06-13,14:15,Perth Stadium,West Coast,10.13,North Melbourne,10.14,2026,15,Tylar Young,11,9,2,0,95
 2026-06-14,13:10,Bellerive Oval,Brisbane Lions,17.13,Richmond,12.8,2026,15,Bruce Reville,12,9,3,1,60
 2026-06-14,13:10,Bellerive Oval,Brisbane Lions,17.13,Richmond,12.8,2026,15,Cam Rayner,13,7,6,0,77
+2026-06-14,13:10,Bellerive Oval,Brisbane Lions,17.13,Richmond,12.8,2026,15,Charlie Cameron,5,3,2,1,72
 2026-06-14,13:10,Bellerive Oval,Brisbane Lions,17.13,Richmond,12.8,2026,15,Conor McKenna,18,15,3,2,82
 2026-06-14,13:10,Bellerive Oval,Brisbane Lions,17.13,Richmond,12.8,2026,15,Darcy Fort,10,6,4,1,59
 2026-06-14,13:10,Bellerive Oval,Brisbane Lions,17.13,Richmond,12.8,2026,15,Darcy Gardiner,20,16,4,0,84
@@ -106979,7 +106980,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-06-14,13:10,Bellerive Oval,Brisbane Lions,17.13,Richmond,12.8,2026,15,Ty Gallop,11,10,1,0,90
 2026-06-14,13:10,Bellerive Oval,Brisbane Lions,17.13,Richmond,12.8,2026,15,Will Ashcroft,38,19,19,2,79
 2026-06-14,13:10,Bellerive Oval,Brisbane Lions,17.13,Richmond,12.8,2026,15,Zac Bailey,25,18,7,2,85
-2026-06-14,13:10,Bellerive Oval,Brisbane Lions,17.13,Richmond,12.8,2026,15,,5,3,2,1,72
 2026-06-14,13:10,Bellerive Oval,Richmond,12.8,Brisbane Lions,17.13,2026,15,Ben Miller,13,8,5,0,100
 2026-06-14,13:10,Bellerive Oval,Richmond,12.8,Brisbane Lions,17.13,2026,15,Dion Prestia,27,10,17,0,76
 2026-06-14,13:10,Bellerive Oval,Richmond,12.8,Brisbane Lions,17.13,2026,15,Jacob Hopper,17,11,6,0,66
@@ -107373,6 +107373,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-06-21,13:10,M.C.G.,Richmond,6.12,North Melbourne,10.13,2026,16,Tyler Sonsie,11,8,3,0,79
 2026-06-25,19:30,Gabba,Brisbane Lions,19.12,Sydney,12.11,2026,17,Bruce Reville,10,8,2,0,76
 2026-06-25,19:30,Gabba,Brisbane Lions,19.12,Sydney,12.11,2026,17,Cam Rayner,13,10,3,3,82
+2026-06-25,19:30,Gabba,Brisbane Lions,19.12,Sydney,12.11,2026,17,Charlie Cameron,12,9,3,2,80
 2026-06-25,19:30,Gabba,Brisbane Lions,19.12,Sydney,12.11,2026,17,Conor McKenna,15,14,1,2,80
 2026-06-25,19:30,Gabba,Brisbane Lions,19.12,Sydney,12.11,2026,17,Darcy Fort,15,11,4,1,56
 2026-06-25,19:30,Gabba,Brisbane Lions,19.12,Sydney,12.11,2026,17,Darcy Gardiner,12,8,4,0,88
@@ -107393,7 +107394,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-06-25,19:30,Gabba,Brisbane Lions,19.12,Sydney,12.11,2026,17,Ty Gallop,14,13,1,0,95
 2026-06-25,19:30,Gabba,Brisbane Lions,19.12,Sydney,12.11,2026,17,Will Ashcroft,30,22,8,0,83
 2026-06-25,19:30,Gabba,Brisbane Lions,19.12,Sydney,12.11,2026,17,Zac Bailey,20,13,7,2,82
-2026-06-25,19:30,Gabba,Brisbane Lions,19.12,Sydney,12.11,2026,17,,12,9,3,2,80
 2026-06-25,19:30,Gabba,Sydney,12.11,Brisbane Lions,19.12,2026,17,Angus Sheldrick,28,12,16,1,59
 2026-06-25,19:30,Gabba,Sydney,12.11,Brisbane Lions,19.12,2026,17,Brodie Grundy,18,5,13,0,71
 2026-06-25,19:30,Gabba,Sydney,12.11,Brisbane Lions,19.12,2026,17,Caiden Cleary,7,4,3,0,69
@@ -107541,6 +107541,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-06-27,13:15,Docklands,West Coast,9.10,Carlton,17.15,2026,17,Elliot Yeo,15,8,7,0,73
 2026-06-27,13:15,Docklands,West Coast,9.10,Carlton,17.15,2026,17,Hamish Davis,13,5,8,0,77
 2026-06-27,13:15,Docklands,West Coast,9.10,Carlton,17.15,2026,17,Harley Reid,23,15,8,1,85
+2026-06-27,13:15,Docklands,West Coast,9.10,Carlton,17.15,2026,17,Jack Graham,23,13,10,0,72
 2026-06-27,13:15,Docklands,West Coast,9.10,Carlton,17.15,2026,17,Jack Hutchinson,7,2,5,0,66
 2026-06-27,13:15,Docklands,West Coast,9.10,Carlton,17.15,2026,17,Jake Waterman,13,9,4,0,92
 2026-06-27,13:15,Docklands,West Coast,9.10,Carlton,17.15,2026,17,Jobe Shanahan,6,2,4,1,91
@@ -107554,7 +107555,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-06-27,13:15,Docklands,West Coast,9.10,Carlton,17.15,2026,17,Tom McCarthy,19,16,3,0,77
 2026-06-27,13:15,Docklands,West Coast,9.10,Carlton,17.15,2026,17,Tylar Young,10,10,0,0,93
 2026-06-27,13:15,Docklands,West Coast,9.10,Carlton,17.15,2026,17,Willem Duursma,12,7,5,1,72
-2026-06-27,13:15,Docklands,West Coast,9.10,Carlton,17.15,2026,17,,23,13,10,0,72
 2026-06-27,16:15,M.C.G.,Collingwood,15.16,Richmond,11.6,2026,17,Beau McCreery,10,6,4,0,77
 2026-06-27,16:15,M.C.G.,Collingwood,15.16,Richmond,11.6,2026,17,Billy Frampton,14,10,4,0,100
 2026-06-27,16:15,M.C.G.,Collingwood,15.16,Richmond,11.6,2026,17,Dan Houston,28,18,10,1,76
@@ -107580,6 +107580,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-06-27,16:15,M.C.G.,Collingwood,15.16,Richmond,11.6,2026,17,Tim Membrey,12,8,4,2,84
 2026-06-27,16:15,M.C.G.,Richmond,11.6,Collingwood,15.16,2026,17,Ben Miller,16,13,3,0,100
 2026-06-27,16:15,M.C.G.,Richmond,11.6,Collingwood,15.16,2026,17,Dion Prestia,16,7,9,0,68
+2026-06-27,16:15,M.C.G.,Richmond,11.6,Collingwood,15.16,2026,17,Jack Ross,24,8,16,0,67
 2026-06-27,16:15,M.C.G.,Richmond,11.6,Collingwood,15.16,2026,17,James Trezise,20,6,14,0,76
 2026-06-27,16:15,M.C.G.,Richmond,11.6,Collingwood,15.16,2026,17,Jasper Alger,9,5,4,2,71
 2026-06-27,16:15,M.C.G.,Richmond,11.6,Collingwood,15.16,2026,17,Jayden Short,21,17,4,0,84
@@ -107600,7 +107601,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-06-27,16:15,M.C.G.,Richmond,11.6,Collingwood,15.16,2026,17,Tim Taranto,26,16,10,4,85
 2026-06-27,16:15,M.C.G.,Richmond,11.6,Collingwood,15.16,2026,17,Toby Nankervis,14,4,10,0,67
 2026-06-27,16:15,M.C.G.,Richmond,11.6,Collingwood,15.16,2026,17,Tom Brown,18,9,9,0,78
-2026-06-27,16:15,M.C.G.,Richmond,11.6,Collingwood,15.16,2026,17,,24,8,16,0,67
 2026-06-28,15:15,Docklands,Essendon,9.11,North Melbourne,10.19,2026,17,Andrew McGrath,26,13,13,0,92
 2026-06-28,15:15,Docklands,Essendon,9.11,North Melbourne,10.19,2026,17,Archer Day-Wicks,14,7,7,0,67
 2026-06-28,15:15,Docklands,Essendon,9.11,North Melbourne,10.19,2026,17,Archie Perkins,12,9,3,0,69
@@ -107695,6 +107695,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-06-28,15:10,Perth Stadium,Gold Coast,3.11,Fremantle,11.14,2026,17,Zeke Uwland,23,14,9,0,77
 2026-07-02,19:30,Kardinia Park,Brisbane Lions,19.9,Geelong,14.17,2026,18,Bruce Reville,17,11,6,0,82
 2026-07-02,19:30,Kardinia Park,Brisbane Lions,19.9,Geelong,14.17,2026,18,Cam Rayner,24,16,8,1,78
+2026-07-02,19:30,Kardinia Park,Brisbane Lions,19.9,Geelong,14.17,2026,18,Charlie Cameron,8,6,2,2,81
 2026-07-02,19:30,Kardinia Park,Brisbane Lions,19.9,Geelong,14.17,2026,18,Conor McKenna,18,14,4,2,86
 2026-07-02,19:30,Kardinia Park,Brisbane Lions,19.9,Geelong,14.17,2026,18,Darcy Fort,7,5,2,1,57
 2026-07-02,19:30,Kardinia Park,Brisbane Lions,19.9,Geelong,14.17,2026,18,Darcy Gardiner,10,5,5,0,77
@@ -107715,7 +107716,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-02,19:30,Kardinia Park,Brisbane Lions,19.9,Geelong,14.17,2026,18,Ty Gallop,15,10,5,0,93
 2026-07-02,19:30,Kardinia Park,Brisbane Lions,19.9,Geelong,14.17,2026,18,Will Ashcroft,32,23,9,0,84
 2026-07-02,19:30,Kardinia Park,Brisbane Lions,19.9,Geelong,14.17,2026,18,Zac Bailey,20,13,7,3,75
-2026-07-02,19:30,Kardinia Park,Brisbane Lions,19.9,Geelong,14.17,2026,18,,8,6,2,2,81
 2026-07-02,19:30,Kardinia Park,Geelong,14.17,Brisbane Lions,19.9,2026,18,Bailey Smith,31,17,14,0,85
 2026-07-02,19:30,Kardinia Park,Geelong,14.17,Brisbane Lions,19.9,2026,18,Connor OSullivan,14,6,8,0,87
 2026-07-02,19:30,Kardinia Park,Geelong,14.17,Brisbane Lions,19.9,2026,18,Jack Henry,5,2,3,0,65
@@ -107769,7 +107769,9 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-03,18:10,Perth Stadium,West Coast,11.8,Adelaide,15.9,2026,18,Elliot Yeo,7,3,4,0,78
 2026-07-03,18:10,Perth Stadium,West Coast,11.8,Adelaide,15.9,2026,18,Hamish Davis,10,5,5,0,80
 2026-07-03,18:10,Perth Stadium,West Coast,11.8,Adelaide,15.9,2026,18,Harley Reid,23,11,12,0,78
+2026-07-03,18:10,Perth Stadium,West Coast,11.8,Adelaide,15.9,2026,18,Jack Graham,12,4,8,0,74
 2026-07-03,18:10,Perth Stadium,West Coast,11.8,Adelaide,15.9,2026,18,Jack Hutchinson,10,1,9,0,69
+2026-07-03,18:10,Perth Stadium,West Coast,11.8,Adelaide,15.9,2026,18,Jack Williams,11,8,3,1,74
 2026-07-03,18:10,Perth Stadium,West Coast,11.8,Adelaide,15.9,2026,18,Jake Waterman,10,10,0,3,91
 2026-07-03,18:10,Perth Stadium,West Coast,11.8,Adelaide,15.9,2026,18,Jobe Shanahan,13,7,6,3,94
 2026-07-03,18:10,Perth Stadium,West Coast,11.8,Adelaide,15.9,2026,18,Liam Baker,17,10,7,0,84
@@ -107783,8 +107785,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-03,18:10,Perth Stadium,West Coast,11.8,Adelaide,15.9,2026,18,Tom McCarthy,19,14,5,0,77
 2026-07-03,18:10,Perth Stadium,West Coast,11.8,Adelaide,15.9,2026,18,Tylar Young,15,14,1,0,92
 2026-07-03,18:10,Perth Stadium,West Coast,11.8,Adelaide,15.9,2026,18,Willem Duursma,12,7,5,1,74
-2026-07-03,18:10,Perth Stadium,West Coast,11.8,Adelaide,15.9,2026,18,,12,4,8,0,74
-2026-07-03,18:10,Perth Stadium,West Coast,11.8,Adelaide,15.9,2026,18,,11,8,3,1,74
 2026-07-03,19:40,S.C.G.,Sydney,13.12,Western Bulldogs,7.13,2026,18,Angus Sheldrick,26,12,14,0,64
 2026-07-03,19:40,S.C.G.,Sydney,13.12,Western Bulldogs,7.13,2026,18,Brodie Grundy,17,6,11,0,80
 2026-07-03,19:40,S.C.G.,Sydney,13.12,Western Bulldogs,7.13,2026,18,Caiden Cleary,17,9,8,1,75
@@ -107902,6 +107902,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-04,19:35,M.C.G.,Carlton,10.14,Richmond,10.12,2026,18,Will Hayward,15,7,8,0,81
 2026-07-04,19:35,M.C.G.,Richmond,10.12,Carlton,10.14,2026,18,Ben Miller,7,4,3,0,91
 2026-07-04,19:35,M.C.G.,Richmond,10.12,Carlton,10.14,2026,18,Hugo Ralphsmith,20,9,11,0,74
+2026-07-04,19:35,M.C.G.,Richmond,10.12,Carlton,10.14,2026,18,Jack Ross,10,2,8,0,36
 2026-07-04,19:35,M.C.G.,Richmond,10.12,Carlton,10.14,2026,18,James Trezise,10,5,5,0,78
 2026-07-04,19:35,M.C.G.,Richmond,10.12,Carlton,10.14,2026,18,Jasper Alger,9,2,7,1,78
 2026-07-04,19:35,M.C.G.,Richmond,10.12,Carlton,10.14,2026,18,Jayden Short,16,12,4,0,79
@@ -107922,7 +107923,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-04,19:35,M.C.G.,Richmond,10.12,Carlton,10.14,2026,18,Toby Nankervis,19,6,13,0,81
 2026-07-04,19:35,M.C.G.,Richmond,10.12,Carlton,10.14,2026,18,Tom Brown,12,11,1,0,85
 2026-07-04,19:35,M.C.G.,Richmond,10.12,Carlton,10.14,2026,18,Tom Lynch,8,6,2,0,92
-2026-07-04,19:35,M.C.G.,Richmond,10.12,Carlton,10.14,2026,18,,10,2,8,0,36
 2026-07-04,13:35,Manuka Oval,Fremantle,13.10,Greater Western Sydney,16.13,2026,18,Alex Pearce,8,3,5,0,95
 2026-07-04,13:35,Manuka Oval,Fremantle,13.10,Greater Western Sydney,16.13,2026,18,Andrew Brayshaw,22,11,11,0,81
 2026-07-04,13:35,Manuka Oval,Fremantle,13.10,Greater Western Sydney,16.13,2026,18,Brennan Cox,12,7,5,0,83
@@ -108390,7 +108390,9 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-12,13:10,Docklands,West Coast,9.16,Western Bulldogs,13.8,2026,19,Elliot Yeo,12,7,5,0,66
 2026-07-12,13:10,Docklands,West Coast,9.16,Western Bulldogs,13.8,2026,19,Hamish Davis,14,10,4,0,73
 2026-07-12,13:10,Docklands,West Coast,9.16,Western Bulldogs,13.8,2026,19,Harley Reid,27,12,15,1,77
+2026-07-12,13:10,Docklands,West Coast,9.16,Western Bulldogs,13.8,2026,19,Jack Graham,18,11,7,1,77
 2026-07-12,13:10,Docklands,West Coast,9.16,Western Bulldogs,13.8,2026,19,Jack Hutchinson,9,5,4,0,73
+2026-07-12,13:10,Docklands,West Coast,9.16,Western Bulldogs,13.8,2026,19,Jack Williams,9,7,2,1,74
 2026-07-12,13:10,Docklands,West Coast,9.16,Western Bulldogs,13.8,2026,19,Jake Waterman,11,10,1,1,90
 2026-07-12,13:10,Docklands,West Coast,9.16,Western Bulldogs,13.8,2026,19,Jobe Shanahan,7,6,1,2,97
 2026-07-12,13:10,Docklands,West Coast,9.16,Western Bulldogs,13.8,2026,19,Liam Baker,18,17,1,0,81
@@ -108404,8 +108406,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-12,13:10,Docklands,West Coast,9.16,Western Bulldogs,13.8,2026,19,Tom McCarthy,22,20,2,0,83
 2026-07-12,13:10,Docklands,West Coast,9.16,Western Bulldogs,13.8,2026,19,Tylar Young,13,13,0,0,88
 2026-07-12,13:10,Docklands,West Coast,9.16,Western Bulldogs,13.8,2026,19,Willem Duursma,20,10,10,1,79
-2026-07-12,13:10,Docklands,West Coast,9.16,Western Bulldogs,13.8,2026,19,,18,11,7,1,77
-2026-07-12,13:10,Docklands,West Coast,9.16,Western Bulldogs,13.8,2026,19,,9,7,2,1,74
 2026-07-12,13:10,Docklands,Western Bulldogs,13.8,West Coast,9.16,2026,19,Aaron Naughton,14,10,4,5,87
 2026-07-12,13:10,Docklands,Western Bulldogs,13.8,West Coast,9.16,2026,19,Arthur Jones,9,7,2,1,80
 2026-07-12,13:10,Docklands,Western Bulldogs,13.8,West Coast,9.16,2026,19,Bailey Dale,29,23,6,0,73
@@ -108431,6 +108431,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-12,13:10,Docklands,Western Bulldogs,13.8,West Coast,9.16,2026,19,Tom Liberatore,23,6,17,0,73
 2026-07-12,16:40,Gabba,Brisbane Lions,22.17,Essendon,8.11,2026,19,Bruce Reville,23,12,11,0,78
 2026-07-12,16:40,Gabba,Brisbane Lions,22.17,Essendon,8.11,2026,19,Cam Rayner,23,11,12,0,80
+2026-07-12,16:40,Gabba,Brisbane Lions,22.17,Essendon,8.11,2026,19,Charlie Cameron,11,9,2,2,80
 2026-07-12,16:40,Gabba,Brisbane Lions,22.17,Essendon,8.11,2026,19,Conor McKenna,10,7,3,2,78
 2026-07-12,16:40,Gabba,Brisbane Lions,22.17,Essendon,8.11,2026,19,Darcy Fort,11,6,5,0,51
 2026-07-12,16:40,Gabba,Brisbane Lions,22.17,Essendon,8.11,2026,19,Darcy Wilmot,23,16,7,0,83
@@ -108451,7 +108452,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-12,16:40,Gabba,Brisbane Lions,22.17,Essendon,8.11,2026,19,Ty Gallop,9,9,0,0,93
 2026-07-12,16:40,Gabba,Brisbane Lions,22.17,Essendon,8.11,2026,19,Will Ashcroft,33,20,13,3,80
 2026-07-12,16:40,Gabba,Brisbane Lions,22.17,Essendon,8.11,2026,19,Zac Bailey,23,14,9,2,91
-2026-07-12,16:40,Gabba,Brisbane Lions,22.17,Essendon,8.11,2026,19,,11,9,2,2,80
 2026-07-12,16:40,Gabba,Essendon,8.11,Brisbane Lions,22.17,2026,19,Andrew McGrath,15,8,7,1,81
 2026-07-12,16:40,Gabba,Essendon,8.11,Brisbane Lions,22.17,2026,19,Angus Clarke,10,5,5,0,74
 2026-07-12,16:40,Gabba,Essendon,8.11,Brisbane Lions,22.17,2026,19,Archer Day-Wicks,8,2,6,0,71
@@ -108752,6 +108752,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-18,19:35,M.C.G.,Collingwood,14.6,Carlton,10.9,2026,20,Steele Sidebottom,15,8,7,0,76
 2026-07-18,19:35,M.C.G.,Collingwood,14.6,Carlton,10.9,2026,20,Tim Membrey,16,8,8,3,80
 2026-07-18,18:10,Perth Stadium,Brisbane Lions,13.15,West Coast,10.9,2026,20,Cam Rayner,16,8,8,1,77
+2026-07-18,18:10,Perth Stadium,Brisbane Lions,13.15,West Coast,10.9,2026,20,Charlie Cameron,9,8,1,2,73
 2026-07-18,18:10,Perth Stadium,Brisbane Lions,13.15,West Coast,10.9,2026,20,Conor McKenna,9,7,2,1,79
 2026-07-18,18:10,Perth Stadium,Brisbane Lions,13.15,West Coast,10.9,2026,20,Darcy Fort,7,2,5,0,52
 2026-07-18,18:10,Perth Stadium,Brisbane Lions,13.15,West Coast,10.9,2026,20,Darcy Wilmot,20,17,3,0,80
@@ -108773,7 +108774,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-18,18:10,Perth Stadium,Brisbane Lions,13.15,West Coast,10.9,2026,20,Ty Gallop,10,6,4,0,92
 2026-07-18,18:10,Perth Stadium,Brisbane Lions,13.15,West Coast,10.9,2026,20,Will Ashcroft,32,17,15,0,78
 2026-07-18,18:10,Perth Stadium,Brisbane Lions,13.15,West Coast,10.9,2026,20,Zac Bailey,26,15,11,1,94
-2026-07-18,18:10,Perth Stadium,Brisbane Lions,13.15,West Coast,10.9,2026,20,,9,8,1,2,73
 2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,Bailey Williams,16,10,6,0,76
 2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,Bo Allan,10,2,8,0,83
 2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,Brady Hough,8,5,3,0,86
@@ -108781,7 +108781,9 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,Elliot Yeo,9,6,3,0,78
 2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,Hamish Davis,17,9,8,0,88
 2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,Harley Reid,23,11,12,0,69
+2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,Jack Graham,13,11,2,0,78
 2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,Jack Hutchinson,1,1,0,0,2
+2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,Jack Williams,8,3,5,0,67
 2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,Jake Waterman,11,8,3,5,91
 2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,Jobe Shanahan,11,8,3,3,89
 2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,Liam Baker,16,7,9,0,84
@@ -108795,8 +108797,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,Tom McCarthy,23,16,7,0,81
 2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,Tylar Young,11,7,4,0,88
 2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,Willem Duursma,14,11,3,1,79
-2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,,13,11,2,0,78
-2026-07-18,18:10,Perth Stadium,West Coast,10.9,Brisbane Lions,13.15,2026,20,,8,3,5,0,67
 2026-07-19,15:15,Carrara,Gold Coast,9.14,Western Bulldogs,11.11,2026,20,Bailey Humphrey,12,7,5,1,76
 2026-07-19,15:15,Carrara,Gold Coast,9.14,Western Bulldogs,11.11,2026,20,Beau Addinsall,17,7,10,0,67
 2026-07-19,15:15,Carrara,Gold Coast,9.14,Western Bulldogs,11.11,2026,20,Ben King,11,8,3,1,80
@@ -109058,6 +109058,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-24,18:10,Perth Stadium,West Coast,6.6,Fremantle,16.16,2026,21,Hamish Davis,8,5,3,1,76
 2026-07-24,18:10,Perth Stadium,West Coast,6.6,Fremantle,16.16,2026,21,Harley Reid,30,16,14,0,85
 2026-07-24,18:10,Perth Stadium,West Coast,6.6,Fremantle,16.16,2026,21,Harvey Johnston,12,3,9,0,74
+2026-07-24,18:10,Perth Stadium,West Coast,6.6,Fremantle,16.16,2026,21,Jack Williams,7,5,2,2,80
 2026-07-24,18:10,Perth Stadium,West Coast,6.6,Fremantle,16.16,2026,21,Jake Waterman,5,3,2,1,75
 2026-07-24,18:10,Perth Stadium,West Coast,6.6,Fremantle,16.16,2026,21,Jobe Shanahan,6,4,2,0,92
 2026-07-24,18:10,Perth Stadium,West Coast,6.6,Fremantle,16.16,2026,21,Liam Duggan,14,11,3,0,78
@@ -109072,7 +109073,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-24,18:10,Perth Stadium,West Coast,6.6,Fremantle,16.16,2026,21,Tom McCarthy,26,19,7,0,85
 2026-07-24,18:10,Perth Stadium,West Coast,6.6,Fremantle,16.16,2026,21,Tylar Young,10,10,0,0,68
 2026-07-24,18:10,Perth Stadium,West Coast,6.6,Fremantle,16.16,2026,21,Willem Duursma,19,8,11,0,68
-2026-07-24,18:10,Perth Stadium,West Coast,6.6,Fremantle,16.16,2026,21,,7,5,2,2,80
 2026-07-25,13:05,Docklands,Carlton,16.14,Gold Coast,15.7,2026,21,Adam Cerra,20,9,11,0,85
 2026-07-25,13:05,Docklands,Carlton,16.14,Gold Coast,15.7,2026,21,Ben Ainsworth,19,14,5,1,81
 2026-07-25,13:05,Docklands,Carlton,16.14,Gold Coast,15.7,2026,21,Billy Wilson,24,16,8,0,84
@@ -109121,6 +109121,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-25,13:05,Docklands,Gold Coast,15.7,Carlton,16.14,2026,21,Zeke Uwland,9,4,5,0,70
 2026-07-25,19:40,Docklands,Richmond,7.6,Western Bulldogs,15.15,2026,21,Dion Prestia,24,15,9,0,81
 2026-07-25,19:40,Docklands,Richmond,7.6,Western Bulldogs,15.15,2026,21,Hugo Ralphsmith,7,2,5,0,71
+2026-07-25,19:40,Docklands,Richmond,7.6,Western Bulldogs,15.15,2026,21,Jack Ross,26,12,14,0,70
 2026-07-25,19:40,Docklands,Richmond,7.6,Western Bulldogs,15.15,2026,21,Jayden Short,26,22,4,0,82
 2026-07-25,19:40,Docklands,Richmond,7.6,Western Bulldogs,15.15,2026,21,Kye Annand,10,7,3,0,90
 2026-07-25,19:40,Docklands,Richmond,7.6,Western Bulldogs,15.15,2026,21,Luke Trainor,11,7,4,0,79
@@ -109141,7 +109142,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-25,19:40,Docklands,Richmond,7.6,Western Bulldogs,15.15,2026,21,Tom Lynch,8,4,4,2,86
 2026-07-25,19:40,Docklands,Richmond,7.6,Western Bulldogs,15.15,2026,21,Tyler Sonsie,20,12,8,0,78
 2026-07-25,19:40,Docklands,Richmond,7.6,Western Bulldogs,15.15,2026,21,Zane Peucker,10,9,1,0,58
-2026-07-25,19:40,Docklands,Richmond,7.6,Western Bulldogs,15.15,2026,21,,26,12,14,0,70
 2026-07-25,19:40,Docklands,Western Bulldogs,15.15,Richmond,7.6,2026,21,Aaron Naughton,11,6,5,1,74
 2026-07-25,19:40,Docklands,Western Bulldogs,15.15,Richmond,7.6,2026,21,Arthur Jones,10,6,4,1,72
 2026-07-25,19:40,Docklands,Western Bulldogs,15.15,Richmond,7.6,2026,21,Bailey Williams,26,15,11,0,76
@@ -109304,6 +109304,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-26,15:15,Docklands,St Kilda,13.15,North Melbourne,8.14,2026,21,Tobie Travaglia,11,6,5,0,58
 2026-07-26,15:15,Docklands,St Kilda,13.15,North Melbourne,8.14,2026,21,Tom De Koning,19,11,8,0,82
 2026-07-26,13:10,Gabba,Brisbane Lions,19.12,Port Adelaide,9.13,2026,21,Cam Rayner,17,6,11,2,81
+2026-07-26,13:10,Gabba,Brisbane Lions,19.12,Port Adelaide,9.13,2026,21,Charlie Cameron,12,9,3,3,74
 2026-07-26,13:10,Gabba,Brisbane Lions,19.12,Port Adelaide,9.13,2026,21,Conor McKenna,7,6,1,0,76
 2026-07-26,13:10,Gabba,Brisbane Lions,19.12,Port Adelaide,9.13,2026,21,Darcy Fort,11,5,6,0,63
 2026-07-26,13:10,Gabba,Brisbane Lions,19.12,Port Adelaide,9.13,2026,21,Darcy Wilmot,16,13,3,0,82
@@ -109325,7 +109326,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-07-26,13:10,Gabba,Brisbane Lions,19.12,Port Adelaide,9.13,2026,21,Ty Gallop,15,14,1,0,90
 2026-07-26,13:10,Gabba,Brisbane Lions,19.12,Port Adelaide,9.13,2026,21,Will Ashcroft,30,22,8,2,81
 2026-07-26,13:10,Gabba,Brisbane Lions,19.12,Port Adelaide,9.13,2026,21,Zac Bailey,26,18,8,3,85
-2026-07-26,13:10,Gabba,Brisbane Lions,19.12,Port Adelaide,9.13,2026,21,,12,9,3,3,74
 2026-07-26,13:10,Gabba,Port Adelaide,9.13,Brisbane Lions,19.12,2026,21,Aliir Aliir,15,12,3,0,100
 2026-07-26,13:10,Gabba,Port Adelaide,9.13,Brisbane Lions,19.12,2026,21,Balyn OBrien,5,0,5,0,77
 2026-07-26,13:10,Gabba,Port Adelaide,9.13,Brisbane Lions,19.12,2026,21,Brandon Zerk-Thatcher,5,2,3,0,94
@@ -109489,6 +109489,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-01,18:05,Adelaide Oval,Port Adelaide,9.9,Greater Western Sydney,10.15,2026,22,Xavier Bamert,13,13,0,1,85
 2026-08-01,19:40,Docklands,Brisbane Lions,11.12,Carlton,24.10,2026,22,Bruce Reville,12,6,6,0,74
 2026-08-01,19:40,Docklands,Brisbane Lions,11.12,Carlton,24.10,2026,22,Cam Rayner,20,12,8,1,92
+2026-08-01,19:40,Docklands,Brisbane Lions,11.12,Carlton,24.10,2026,22,Charlie Cameron,9,9,0,2,83
 2026-08-01,19:40,Docklands,Brisbane Lions,11.12,Carlton,24.10,2026,22,Conor McKenna,11,10,1,0,84
 2026-08-01,19:40,Docklands,Brisbane Lions,11.12,Carlton,24.10,2026,22,Darcy Fort,11,6,5,0,65
 2026-08-01,19:40,Docklands,Brisbane Lions,11.12,Carlton,24.10,2026,22,Darcy Wilmot,13,11,2,0,83
@@ -109509,7 +109510,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-01,19:40,Docklands,Brisbane Lions,11.12,Carlton,24.10,2026,22,Sam Draper,10,8,2,1,70
 2026-08-01,19:40,Docklands,Brisbane Lions,11.12,Carlton,24.10,2026,22,Will Ashcroft,32,15,17,2,86
 2026-08-01,19:40,Docklands,Brisbane Lions,11.12,Carlton,24.10,2026,22,Zac Bailey,18,8,10,1,81
-2026-08-01,19:40,Docklands,Brisbane Lions,11.12,Carlton,24.10,2026,22,,9,9,0,2,83
 2026-08-01,19:40,Docklands,Carlton,24.10,Brisbane Lions,11.12,2026,22,Adam Cerra,21,12,9,0,79
 2026-08-01,19:40,Docklands,Carlton,24.10,Brisbane Lions,11.12,2026,22,Ben Ainsworth,17,8,9,1,76
 2026-08-01,19:40,Docklands,Carlton,24.10,Brisbane Lions,11.12,2026,22,Billy Wilson,18,15,3,0,78
@@ -109720,6 +109720,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-02,13:10,M.C.G.,Richmond,12.12,West Coast,9.19,2026,22,Ben Miller,8,4,4,0,83
 2026-08-02,13:10,M.C.G.,Richmond,12.12,West Coast,9.19,2026,22,Dion Prestia,16,7,9,0,70
 2026-08-02,13:10,M.C.G.,Richmond,12.12,West Coast,9.19,2026,22,Hugo Ralphsmith,18,11,7,2,92
+2026-08-02,13:10,M.C.G.,Richmond,12.12,West Coast,9.19,2026,22,Jack Ross,27,12,15,1,80
 2026-08-02,13:10,M.C.G.,Richmond,12.12,West Coast,9.19,2026,22,Jayden Short,17,13,4,1,71
 2026-08-02,13:10,M.C.G.,Richmond,12.12,West Coast,9.19,2026,22,Kye Annand,14,7,7,0,82
 2026-08-02,13:10,M.C.G.,Richmond,12.12,West Coast,9.19,2026,22,Luke Trainor,8,5,3,0,79
@@ -109739,7 +109740,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-02,13:10,M.C.G.,Richmond,12.12,West Coast,9.19,2026,22,Tom Brown,17,13,4,0,74
 2026-08-02,13:10,M.C.G.,Richmond,12.12,West Coast,9.19,2026,22,Tom Lynch,20,12,8,2,91
 2026-08-02,13:10,M.C.G.,Richmond,12.12,West Coast,9.19,2026,22,Tyler Sonsie,20,12,8,1,78
-2026-08-02,13:10,M.C.G.,Richmond,12.12,West Coast,9.19,2026,22,,27,12,15,1,80
 2026-08-02,13:10,M.C.G.,West Coast,9.19,Richmond,12.12,2026,22,Bailey Williams,13,7,6,0,84
 2026-08-02,13:10,M.C.G.,West Coast,9.19,Richmond,12.12,2026,22,Bo Allan,9,7,2,0,74
 2026-08-02,13:10,M.C.G.,West Coast,9.19,Richmond,12.12,2026,22,Brady Hough,13,7,6,0,77
@@ -109748,6 +109748,8 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-02,13:10,M.C.G.,West Coast,9.19,Richmond,12.12,2026,22,Elliot Yeo,22,10,12,0,70
 2026-08-02,13:10,M.C.G.,West Coast,9.19,Richmond,12.12,2026,22,Harley Reid,34,17,17,0,82
 2026-08-02,13:10,M.C.G.,West Coast,9.19,Richmond,12.12,2026,22,Harvey Johnston,6,5,1,1,73
+2026-08-02,13:10,M.C.G.,West Coast,9.19,Richmond,12.12,2026,22,Jack Graham,18,9,9,0,76
+2026-08-02,13:10,M.C.G.,West Coast,9.19,Richmond,12.12,2026,22,Jack Williams,6,4,2,2,65
 2026-08-02,13:10,M.C.G.,West Coast,9.19,Richmond,12.12,2026,22,Jake Waterman,16,13,3,2,95
 2026-08-02,13:10,M.C.G.,West Coast,9.19,Richmond,12.12,2026,22,Jobe Shanahan,10,7,3,1,93
 2026-08-02,13:10,M.C.G.,West Coast,9.19,Richmond,12.12,2026,22,Liam Duggan,12,7,5,1,77
@@ -109761,8 +109763,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-02,13:10,M.C.G.,West Coast,9.19,Richmond,12.12,2026,22,Tom McCarthy,22,19,3,0,79
 2026-08-02,13:10,M.C.G.,West Coast,9.19,Richmond,12.12,2026,22,Tylar Young,7,5,2,0,82
 2026-08-02,13:10,M.C.G.,West Coast,9.19,Richmond,12.12,2026,22,Willem Duursma,11,6,5,1,80
-2026-08-02,13:10,M.C.G.,West Coast,9.19,Richmond,12.12,2026,22,,18,9,9,0,76
-2026-08-02,13:10,M.C.G.,West Coast,9.19,Richmond,12.12,2026,22,,6,4,2,2,65
 2026-08-06,19:30,Docklands,North Melbourne,15.10,Western Bulldogs,11.11,2026,23,Aidan Corr,7,4,3,0,37
 2026-08-06,19:30,Docklands,North Melbourne,15.10,Western Bulldogs,11.11,2026,23,Caleb Daniel,33,18,15,0,77
 2026-08-06,19:30,Docklands,North Melbourne,15.10,Western Bulldogs,11.11,2026,23,Cameron Zurhaar,19,10,9,0,83
@@ -109810,6 +109810,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-06,19:30,Docklands,Western Bulldogs,11.11,North Melbourne,15.10,2026,23,Tim English,12,5,7,0,68
 2026-08-06,19:30,Docklands,Western Bulldogs,11.11,North Melbourne,15.10,2026,23,Tom Liberatore,15,7,8,1,64
 2026-08-07,19:40,Gabba,Brisbane Lions,18.17,Hawthorn,8.10,2026,23,Cam Rayner,15,10,5,1,83
+2026-08-07,19:40,Gabba,Brisbane Lions,18.17,Hawthorn,8.10,2026,23,Charlie Cameron,15,11,4,3,81
 2026-08-07,19:40,Gabba,Brisbane Lions,18.17,Hawthorn,8.10,2026,23,Conor McKenna,14,12,2,0,82
 2026-08-07,19:40,Gabba,Brisbane Lions,18.17,Hawthorn,8.10,2026,23,Daniel Annable,9,6,3,1,67
 2026-08-07,19:40,Gabba,Brisbane Lions,18.17,Hawthorn,8.10,2026,23,Darcy Fort,9,7,2,0,61
@@ -109831,7 +109832,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-07,19:40,Gabba,Brisbane Lions,18.17,Hawthorn,8.10,2026,23,Sam Draper,9,7,2,1,56
 2026-08-07,19:40,Gabba,Brisbane Lions,18.17,Hawthorn,8.10,2026,23,Will Ashcroft,39,19,20,0,83
 2026-08-07,19:40,Gabba,Brisbane Lions,18.17,Hawthorn,8.10,2026,23,Zac Bailey,21,16,5,0,76
-2026-08-07,19:40,Gabba,Brisbane Lions,18.17,Hawthorn,8.10,2026,23,,15,11,4,3,81
 2026-08-07,19:40,Gabba,Hawthorn,8.10,Brisbane Lions,18.17,2026,23,Blake Hardwick,19,13,6,0,92
 2026-08-07,19:40,Gabba,Hawthorn,8.10,Brisbane Lions,18.17,2026,23,Cam Mackenzie,20,13,7,0,72
 2026-08-07,19:40,Gabba,Hawthorn,8.10,Brisbane Lions,18.17,2026,23,Connor Macdonald,13,9,4,1,78
@@ -109881,6 +109881,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-08,19:05,Adelaide Oval,Richmond,7.12,Adelaide,9.9,2026,23,Ben Miller,20,11,9,0,87
 2026-08-08,19:05,Adelaide Oval,Richmond,7.12,Adelaide,9.9,2026,23,Dion Prestia,15,9,6,0,71
 2026-08-08,19:05,Adelaide Oval,Richmond,7.12,Adelaide,9.9,2026,23,Hugo Ralphsmith,14,5,9,1,85
+2026-08-08,19:05,Adelaide Oval,Richmond,7.12,Adelaide,9.9,2026,23,Jack Ross,29,14,15,0,82
 2026-08-08,19:05,Adelaide Oval,Richmond,7.12,Adelaide,9.9,2026,23,Jayden Short,16,12,4,0,81
 2026-08-08,19:05,Adelaide Oval,Richmond,7.12,Adelaide,9.9,2026,23,Judson Clarke,13,6,7,0,70
 2026-08-08,19:05,Adelaide Oval,Richmond,7.12,Adelaide,9.9,2026,23,Kye Annand,11,9,2,0,82
@@ -109900,7 +109901,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-08,19:05,Adelaide Oval,Richmond,7.12,Adelaide,9.9,2026,23,Tom Brown,18,15,3,0,78
 2026-08-08,19:05,Adelaide Oval,Richmond,7.12,Adelaide,9.9,2026,23,Tom Lynch,8,5,3,0,90
 2026-08-08,19:05,Adelaide Oval,Richmond,7.12,Adelaide,9.9,2026,23,Tyler Sonsie,6,4,2,0,71
-2026-08-08,19:05,Adelaide Oval,Richmond,7.12,Adelaide,9.9,2026,23,,29,14,15,0,82
 2026-08-08,16:35,Kardinia Park,Essendon,7.8,Geelong,17.15,2026,23,Andrew McGrath,19,9,10,0,78
 2026-08-08,16:35,Kardinia Park,Essendon,7.8,Geelong,17.15,2026,23,Archer Day-Wicks,10,3,7,0,74
 2026-08-08,16:35,Kardinia Park,Essendon,7.8,Geelong,17.15,2026,23,Archie Perkins,11,7,4,2,73
@@ -110161,6 +110161,8 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-09,14:10,Perth Stadium,West Coast,15.8,Collingwood,17.15,2026,23,Cooper Duff-Tytler,12,6,6,1,61
 2026-08-09,14:10,Perth Stadium,West Coast,15.8,Collingwood,17.15,2026,23,Elliot Yeo,28,10,18,1,73
 2026-08-09,14:10,Perth Stadium,West Coast,15.8,Collingwood,17.15,2026,23,Harley Reid,29,7,22,1,87
+2026-08-09,14:10,Perth Stadium,West Coast,15.8,Collingwood,17.15,2026,23,Jack Graham,17,10,7,1,76
+2026-08-09,14:10,Perth Stadium,West Coast,15.8,Collingwood,17.15,2026,23,Jack Williams,7,5,2,2,79
 2026-08-09,14:10,Perth Stadium,West Coast,15.8,Collingwood,17.15,2026,23,Jake Waterman,12,8,4,3,87
 2026-08-09,14:10,Perth Stadium,West Coast,15.8,Collingwood,17.15,2026,23,Jobe Shanahan,5,3,2,2,91
 2026-08-09,14:10,Perth Stadium,West Coast,15.8,Collingwood,17.15,2026,23,Josh Lindsay,19,12,7,0,78
@@ -110175,8 +110177,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-09,14:10,Perth Stadium,West Coast,15.8,Collingwood,17.15,2026,23,Tom McCarthy,24,19,5,0,79
 2026-08-09,14:10,Perth Stadium,West Coast,15.8,Collingwood,17.15,2026,23,Tylar Young,14,9,5,0,84
 2026-08-09,14:10,Perth Stadium,West Coast,15.8,Collingwood,17.15,2026,23,Willem Duursma,16,9,7,0,77
-2026-08-09,14:10,Perth Stadium,West Coast,15.8,Collingwood,17.15,2026,23,,17,10,7,1,76
-2026-08-09,14:10,Perth Stadium,West Coast,15.8,Collingwood,17.15,2026,23,,7,5,2,2,79
 2026-08-14,18:10,Perth Stadium,Adelaide,13.10,Fremantle,16.16,2026,24,Ben Keays,10,6,4,0,87
 2026-08-14,18:10,Perth Stadium,Adelaide,13.10,Fremantle,16.16,2026,24,Brayden Cook,15,9,6,2,79
 2026-08-14,18:10,Perth Stadium,Adelaide,13.10,Fremantle,16.16,2026,24,Callum Ah Chee,8,6,2,1,83
@@ -110316,6 +110316,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-15,15:45,Docklands,North Melbourne,17.8,Geelong,19.11,2026,24,Wil Dawson,4,1,3,0,56
 2026-08-15,15:45,Docklands,North Melbourne,17.8,Geelong,19.11,2026,24,Zac Banch,12,7,5,1,76
 2026-08-15,16:15,Gabba,Brisbane Lions,14.11,Gold Coast,6.17,2026,24,Cam Rayner,15,11,4,1,79
+2026-08-15,16:15,Gabba,Brisbane Lions,14.11,Gold Coast,6.17,2026,24,Charlie Cameron,17,14,3,2,79
 2026-08-15,16:15,Gabba,Brisbane Lions,14.11,Gold Coast,6.17,2026,24,Conor McKenna,9,5,4,0,72
 2026-08-15,16:15,Gabba,Brisbane Lions,14.11,Gold Coast,6.17,2026,24,Daniel Annable,7,6,1,0,71
 2026-08-15,16:15,Gabba,Brisbane Lions,14.11,Gold Coast,6.17,2026,24,Darcy Fort,8,5,3,1,56
@@ -110337,7 +110338,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-15,16:15,Gabba,Brisbane Lions,14.11,Gold Coast,6.17,2026,24,Sam Draper,4,2,2,0,59
 2026-08-15,16:15,Gabba,Brisbane Lions,14.11,Gold Coast,6.17,2026,24,Will Ashcroft,31,19,12,1,80
 2026-08-15,16:15,Gabba,Brisbane Lions,14.11,Gold Coast,6.17,2026,24,Zac Bailey,27,16,11,0,76
-2026-08-15,16:15,Gabba,Brisbane Lions,14.11,Gold Coast,6.17,2026,24,,17,14,3,2,79
 2026-08-15,16:15,Gabba,Gold Coast,6.17,Brisbane Lions,14.11,2026,24,Bailey Humphrey,19,8,11,1,82
 2026-08-15,16:15,Gabba,Gold Coast,6.17,Brisbane Lions,14.11,2026,24,Beau Addinsall,11,4,7,0,74
 2026-08-15,16:15,Gabba,Gold Coast,6.17,Brisbane Lions,14.11,2026,24,Ben King,6,4,2,2,82
@@ -110411,6 +110411,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-15,12:35,M.C.G.,Richmond,6.9,St Kilda,14.10,2026,24,Dion Prestia,27,13,14,0,74
 2026-08-15,12:35,M.C.G.,Richmond,6.9,St Kilda,14.10,2026,24,Harry Armstrong,3,0,3,0,64
 2026-08-15,12:35,M.C.G.,Richmond,6.9,St Kilda,14.10,2026,24,Hugo Ralphsmith,15,8,7,0,87
+2026-08-15,12:35,M.C.G.,Richmond,6.9,St Kilda,14.10,2026,24,Jack Ross,16,6,10,1,73
 2026-08-15,12:35,M.C.G.,Richmond,6.9,St Kilda,14.10,2026,24,Jayden Short,18,12,6,0,76
 2026-08-15,12:35,M.C.G.,Richmond,6.9,St Kilda,14.10,2026,24,Judson Clarke,15,8,7,0,74
 2026-08-15,12:35,M.C.G.,Richmond,6.9,St Kilda,14.10,2026,24,Kye Annand,9,4,5,0,82
@@ -110429,7 +110430,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-15,12:35,M.C.G.,Richmond,6.9,St Kilda,14.10,2026,24,Toby Nankervis,20,3,17,0,74
 2026-08-15,12:35,M.C.G.,Richmond,6.9,St Kilda,14.10,2026,24,Tom Brown,13,12,1,0,81
 2026-08-15,12:35,M.C.G.,Richmond,6.9,St Kilda,14.10,2026,24,Tom Lynch,6,4,2,1,86
-2026-08-15,12:35,M.C.G.,Richmond,6.9,St Kilda,14.10,2026,24,,16,6,10,1,73
 2026-08-15,12:35,M.C.G.,St Kilda,14.10,Richmond,6.9,2026,24,Alix Tauru,7,5,2,0,57
 2026-08-15,12:35,M.C.G.,St Kilda,14.10,Richmond,6.9,2026,24,Angus Hastie,17,11,6,0,70
 2026-08-15,12:35,M.C.G.,St Kilda,14.10,Richmond,6.9,2026,24,Bradley Hill,41,30,11,0,86
@@ -110575,6 +110575,8 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-16,13:40,Sydney Showground,West Coast,7.15,Greater Western Sydney,16.15,2026,24,Elliot Yeo,18,10,8,0,74
 2026-08-16,13:40,Sydney Showground,West Coast,7.15,Greater Western Sydney,16.15,2026,24,Hamish Davis,6,4,2,0,75
 2026-08-16,13:40,Sydney Showground,West Coast,7.15,Greater Western Sydney,16.15,2026,24,Harley Reid,25,14,11,0,79
+2026-08-16,13:40,Sydney Showground,West Coast,7.15,Greater Western Sydney,16.15,2026,24,Jack Graham,26,11,15,0,77
+2026-08-16,13:40,Sydney Showground,West Coast,7.15,Greater Western Sydney,16.15,2026,24,Jack Williams,10,9,1,0,80
 2026-08-16,13:40,Sydney Showground,West Coast,7.15,Greater Western Sydney,16.15,2026,24,Jake Waterman,13,9,4,2,83
 2026-08-16,13:40,Sydney Showground,West Coast,7.15,Greater Western Sydney,16.15,2026,24,Jobe Shanahan,8,3,5,0,90
 2026-08-16,13:40,Sydney Showground,West Coast,7.15,Greater Western Sydney,16.15,2026,24,Josh Lindsay,12,9,3,0,78
@@ -110589,8 +110591,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-16,13:40,Sydney Showground,West Coast,7.15,Greater Western Sydney,16.15,2026,24,Tom McCarthy,22,19,3,0,82
 2026-08-16,13:40,Sydney Showground,West Coast,7.15,Greater Western Sydney,16.15,2026,24,Tylar Young,18,13,5,0,84
 2026-08-16,13:40,Sydney Showground,West Coast,7.15,Greater Western Sydney,16.15,2026,24,Willem Duursma,6,2,4,0,77
-2026-08-16,13:40,Sydney Showground,West Coast,7.15,Greater Western Sydney,16.15,2026,24,,26,11,15,0,77
-2026-08-16,13:40,Sydney Showground,West Coast,7.15,Greater Western Sydney,16.15,2026,24,,10,9,1,0,80
 2026-08-20,19:30,Docklands,Gold Coast,14.19,St Kilda,12.8,2026,25,Bailey Humphrey,16,3,13,0,81
 2026-08-20,19:30,Docklands,Gold Coast,14.19,St Kilda,12.8,2026,25,Beau Addinsall,20,10,10,0,77
 2026-08-20,19:30,Docklands,Gold Coast,14.19,St Kilda,12.8,2026,25,Ben Jepson,14,7,7,0,70
@@ -110638,6 +110638,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-20,19:30,Docklands,St Kilda,12.8,Gold Coast,14.19,2026,25,Tobie Travaglia,18,8,10,0,74
 2026-08-20,19:30,Docklands,St Kilda,12.8,Gold Coast,14.19,2026,25,Tom De Koning,9,3,6,0,79
 2026-08-21,19:40,M.C.G.,Brisbane Lions,25.9,Collingwood,15.6,2026,25,Cam Rayner,21,12,9,1,83
+2026-08-21,19:40,M.C.G.,Brisbane Lions,25.9,Collingwood,15.6,2026,25,Charlie Cameron,11,5,6,2,80
 2026-08-21,19:40,M.C.G.,Brisbane Lions,25.9,Collingwood,15.6,2026,25,Conor McKenna,11,10,1,4,72
 2026-08-21,19:40,M.C.G.,Brisbane Lions,25.9,Collingwood,15.6,2026,25,Darcy Fort,8,5,3,0,49
 2026-08-21,19:40,M.C.G.,Brisbane Lions,25.9,Collingwood,15.6,2026,25,Darcy Gardiner,8,6,2,0,88
@@ -110659,7 +110660,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-21,19:40,M.C.G.,Brisbane Lions,25.9,Collingwood,15.6,2026,25,Ty Gallop,8,8,0,0,82
 2026-08-21,19:40,M.C.G.,Brisbane Lions,25.9,Collingwood,15.6,2026,25,Will Ashcroft,25,18,7,1,86
 2026-08-21,19:40,M.C.G.,Brisbane Lions,25.9,Collingwood,15.6,2026,25,Zac Bailey,24,14,10,1,79
-2026-08-21,19:40,M.C.G.,Brisbane Lions,25.9,Collingwood,15.6,2026,25,,11,5,6,2,80
 2026-08-21,19:40,M.C.G.,Collingwood,15.6,Brisbane Lions,25.9,2026,25,Angus Anderson,11,7,4,3,79
 2026-08-21,19:40,M.C.G.,Collingwood,15.6,Brisbane Lions,25.9,2026,25,Beau McCreery,17,4,13,0,84
 2026-08-21,19:40,M.C.G.,Collingwood,15.6,Brisbane Lions,25.9,2026,25,Billy Frampton,12,8,4,0,96
@@ -110801,6 +110801,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-22,19:45,Kardinia Park,Richmond,11.10,Geelong,20.13,2026,25,Ben Miller,5,4,1,0,79
 2026-08-22,19:45,Kardinia Park,Richmond,11.10,Geelong,20.13,2026,25,Campbell Gray,11,9,2,0,83
 2026-08-22,19:45,Kardinia Park,Richmond,11.10,Geelong,20.13,2026,25,Hugo Ralphsmith,16,9,7,1,79
+2026-08-22,19:45,Kardinia Park,Richmond,11.10,Geelong,20.13,2026,25,Jack Ross,32,15,17,0,80
 2026-08-22,19:45,Kardinia Park,Richmond,11.10,Geelong,20.13,2026,25,Jayden Short,18,13,5,0,82
 2026-08-22,19:45,Kardinia Park,Richmond,11.10,Geelong,20.13,2026,25,Judson Clarke,7,3,4,0,69
 2026-08-22,19:45,Kardinia Park,Richmond,11.10,Geelong,20.13,2026,25,Kane McAuliffe,22,9,13,0,74
@@ -110820,7 +110821,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-22,19:45,Kardinia Park,Richmond,11.10,Geelong,20.13,2026,25,Toby Nankervis,24,10,14,0,78
 2026-08-22,19:45,Kardinia Park,Richmond,11.10,Geelong,20.13,2026,25,Tom Brown,9,6,3,0,96
 2026-08-22,19:45,Kardinia Park,Richmond,11.10,Geelong,20.13,2026,25,Tom Lynch,6,6,0,3,88
-2026-08-22,19:45,Kardinia Park,Richmond,11.10,Geelong,20.13,2026,25,,32,15,17,0,80
 2026-08-22,16:15,M.C.G.,Melbourne,12.15,Western Bulldogs,16.12,2026,25,Bailey Laurie,8,5,3,0,55
 2026-08-22,16:15,M.C.G.,Melbourne,12.15,Western Bulldogs,16.12,2026,25,Bayley Fritsch,11,7,4,2,96
 2026-08-22,16:15,M.C.G.,Melbourne,12.15,Western Bulldogs,16.12,2026,25,Caleb Windsor,8,3,5,1,77
@@ -110944,6 +110944,8 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-23,17:20,Perth Stadium,West Coast,6.9,Hawthorn,16.11,2026,25,Elliot Yeo,25,11,14,0,76
 2026-08-23,17:20,Perth Stadium,West Coast,6.9,Hawthorn,16.11,2026,25,Hamish Davis,17,8,9,0,72
 2026-08-23,17:20,Perth Stadium,West Coast,6.9,Hawthorn,16.11,2026,25,Harley Reid,21,11,10,1,77
+2026-08-23,17:20,Perth Stadium,West Coast,6.9,Hawthorn,16.11,2026,25,Jack Graham,21,11,10,0,76
+2026-08-23,17:20,Perth Stadium,West Coast,6.9,Hawthorn,16.11,2026,25,Jack Williams,15,8,7,1,73
 2026-08-23,17:20,Perth Stadium,West Coast,6.9,Hawthorn,16.11,2026,25,Jake Waterman,11,7,4,1,88
 2026-08-23,17:20,Perth Stadium,West Coast,6.9,Hawthorn,16.11,2026,25,Jobe Shanahan,6,3,3,0,92
 2026-08-23,17:20,Perth Stadium,West Coast,6.9,Hawthorn,16.11,2026,25,Josh Lindsay,12,7,5,0,74
@@ -110957,8 +110959,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-08-23,17:20,Perth Stadium,West Coast,6.9,Hawthorn,16.11,2026,25,Tom McCarthy,20,16,4,0,81
 2026-08-23,17:20,Perth Stadium,West Coast,6.9,Hawthorn,16.11,2026,25,Tylar Young,19,17,2,0,89
 2026-08-23,17:20,Perth Stadium,West Coast,6.9,Hawthorn,16.11,2026,25,Willem Duursma,19,9,10,0,83
-2026-08-23,17:20,Perth Stadium,West Coast,6.9,Hawthorn,16.11,2026,25,,21,11,10,0,76
-2026-08-23,17:20,Perth Stadium,West Coast,6.9,Hawthorn,16.11,2026,25,,15,8,7,1,73
 2026-08-23,15:20,S.C.G.,North Melbourne,10.10,Sydney,17.21,2026,25,Aidan Corr,12,7,5,0,72
 2026-08-23,15:20,S.C.G.,North Melbourne,10.10,Sydney,17.21,2026,25,Caleb Daniel,26,16,10,0,75
 2026-08-23,15:20,S.C.G.,North Melbourne,10.10,Sydney,17.21,2026,25,Cameron Zurhaar,19,14,5,2,90
@@ -111236,6 +111236,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-09-05,19:05,Adelaide Oval,Western Bulldogs,9.14,Adelaide,14.6,2026,EF,Tim English,10,5,5,0,75
 2026-09-05,19:05,Adelaide Oval,Western Bulldogs,9.14,Adelaide,14.6,2026,EF,Will Lewis,8,5,3,2,65
 2026-09-05,15:15,S.C.G.,Brisbane Lions,13.10,Sydney,21.15,2026,QF,Cam Rayner,11,6,5,0,79
+2026-09-05,15:15,S.C.G.,Brisbane Lions,13.10,Sydney,21.15,2026,QF,Charlie Cameron,4,3,1,0,78
 2026-09-05,15:15,S.C.G.,Brisbane Lions,13.10,Sydney,21.15,2026,QF,Conor McKenna,15,12,3,1,81
 2026-09-05,15:15,S.C.G.,Brisbane Lions,13.10,Sydney,21.15,2026,QF,Darcy Fort,9,6,3,0,53
 2026-09-05,15:15,S.C.G.,Brisbane Lions,13.10,Sydney,21.15,2026,QF,Darcy Gardiner,4,2,2,0,89
@@ -111257,7 +111258,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-09-05,15:15,S.C.G.,Brisbane Lions,13.10,Sydney,21.15,2026,QF,Sam Draper,8,6,2,1,60
 2026-09-05,15:15,S.C.G.,Brisbane Lions,13.10,Sydney,21.15,2026,QF,Will Ashcroft,21,13,8,0,73
 2026-09-05,15:15,S.C.G.,Brisbane Lions,13.10,Sydney,21.15,2026,QF,Zac Bailey,21,15,6,0,82
-2026-09-05,15:15,S.C.G.,Brisbane Lions,13.10,Sydney,21.15,2026,QF,,4,3,1,0,78
 2026-09-05,15:15,S.C.G.,Sydney,21.15,Brisbane Lions,13.10,2026,QF,Angus Sheldrick,17,8,9,0,61
 2026-09-05,15:15,S.C.G.,Sydney,21.15,Brisbane Lions,13.10,2026,QF,Billy Cootee,12,11,1,0,90
 2026-09-05,15:15,S.C.G.,Sydney,21.15,Brisbane Lions,13.10,2026,QF,Braeden Campbell,15,7,8,0,79
@@ -111351,6 +111351,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-09-12,19:35,Gabba,Adelaide,13.13,Brisbane Lions,21.18,2026,SF,Wayne Milera,19,15,4,1,82
 2026-09-12,19:35,Gabba,Adelaide,13.13,Brisbane Lions,21.18,2026,SF,Zac Taylor,17,10,7,0,70
 2026-09-12,19:35,Gabba,Brisbane Lions,21.18,Adelaide,13.13,2026,SF,Cam Rayner,22,16,6,2,79
+2026-09-12,19:35,Gabba,Brisbane Lions,21.18,Adelaide,13.13,2026,SF,Charlie Cameron,14,9,5,5,78
 2026-09-12,19:35,Gabba,Brisbane Lions,21.18,Adelaide,13.13,2026,SF,Conor McKenna,13,12,1,1,86
 2026-09-12,19:35,Gabba,Brisbane Lions,21.18,Adelaide,13.13,2026,SF,Darcy Fort,11,9,2,0,59
 2026-09-12,19:35,Gabba,Brisbane Lions,21.18,Adelaide,13.13,2026,SF,Darcy Gardiner,10,7,3,0,86
@@ -111372,7 +111373,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-09-12,19:35,Gabba,Brisbane Lions,21.18,Adelaide,13.13,2026,SF,Ty Gallop,10,7,3,0,96
 2026-09-12,19:35,Gabba,Brisbane Lions,21.18,Adelaide,13.13,2026,SF,Will Ashcroft,30,17,13,0,84
 2026-09-12,19:35,Gabba,Brisbane Lions,21.18,Adelaide,13.13,2026,SF,Zac Bailey,23,15,8,3,89
-2026-09-12,19:35,Gabba,Brisbane Lions,21.18,Adelaide,13.13,2026,SF,,14,9,5,5,78
 2026-09-18,19:40,S.C.G.,Fremantle,12.11,Sydney,10.11,2026,PF,Alex Pearce,9,2,7,0,94
 2026-09-18,19:40,S.C.G.,Fremantle,12.11,Sydney,10.11,2026,PF,Andrew Brayshaw,29,12,17,0,79
 2026-09-18,19:40,S.C.G.,Fremantle,12.11,Sydney,10.11,2026,PF,Caleb Serong,28,19,9,0,78
@@ -111420,6 +111420,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-09-18,19:40,S.C.G.,Sydney,10.11,Fremantle,12.11,2026,PF,Tom McCartin,16,6,10,0,91
 2026-09-18,19:40,S.C.G.,Sydney,10.11,Fremantle,12.11,2026,PF,Tom Papley,13,10,3,1,82
 2026-09-19,17:15,M.C.G.,Brisbane Lions,20.11,Hawthorn,19.8,2026,PF,Cam Rayner,12,8,4,0,86
+2026-09-19,17:15,M.C.G.,Brisbane Lions,20.11,Hawthorn,19.8,2026,PF,Charlie Cameron,13,10,3,3,80
 2026-09-19,17:15,M.C.G.,Brisbane Lions,20.11,Hawthorn,19.8,2026,PF,Conor McKenna,19,13,6,1,75
 2026-09-19,17:15,M.C.G.,Brisbane Lions,20.11,Hawthorn,19.8,2026,PF,Darcy Fort,10,7,3,0,48
 2026-09-19,17:15,M.C.G.,Brisbane Lions,20.11,Hawthorn,19.8,2026,PF,Darcy Gardiner,5,3,2,0,93
@@ -111441,7 +111442,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-09-19,17:15,M.C.G.,Brisbane Lions,20.11,Hawthorn,19.8,2026,PF,Ty Gallop,8,6,2,0,90
 2026-09-19,17:15,M.C.G.,Brisbane Lions,20.11,Hawthorn,19.8,2026,PF,Will Ashcroft,28,18,10,1,83
 2026-09-19,17:15,M.C.G.,Brisbane Lions,20.11,Hawthorn,19.8,2026,PF,Zac Bailey,18,16,2,0,88
-2026-09-19,17:15,M.C.G.,Brisbane Lions,20.11,Hawthorn,19.8,2026,PF,,13,10,3,3,80
 2026-09-19,17:15,M.C.G.,Hawthorn,19.8,Brisbane Lions,20.11,2026,PF,Bailey Macdonald,4,2,2,0,66
 2026-09-19,17:15,M.C.G.,Hawthorn,19.8,Brisbane Lions,20.11,2026,PF,Blake Hardwick,11,9,2,0,92
 2026-09-19,17:15,M.C.G.,Hawthorn,19.8,Brisbane Lions,20.11,2026,PF,Cam Mackenzie,15,7,8,0,55
@@ -111466,6 +111466,7 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-09-19,17:15,M.C.G.,Hawthorn,19.8,Brisbane Lions,20.11,2026,PF,Tom Barrass,6,5,1,0,84
 2026-09-19,17:15,M.C.G.,Hawthorn,19.8,Brisbane Lions,20.11,2026,PF,Will Day,13,11,2,0,65
 2026-09-26,14:30,M.C.G.,Brisbane Lions,14.12,Fremantle,12.17,2026,GF,Cam Rayner,18,13,5,0,79
+2026-09-26,14:30,M.C.G.,Brisbane Lions,14.12,Fremantle,12.17,2026,GF,Charlie Cameron,16,9,7,3,76
 2026-09-26,14:30,M.C.G.,Brisbane Lions,14.12,Fremantle,12.17,2026,GF,Conor McKenna,10,10,0,1,81
 2026-09-26,14:30,M.C.G.,Brisbane Lions,14.12,Fremantle,12.17,2026,GF,Darcy Fort,8,4,4,0,46
 2026-09-26,14:30,M.C.G.,Brisbane Lions,14.12,Fremantle,12.17,2026,GF,Darcy Gardiner,7,5,2,0,85
@@ -111487,7 +111488,6 @@ date,time,venue,team,team_score,opponent,opponent_score,year,round,player,dispos
 2026-09-26,14:30,M.C.G.,Brisbane Lions,14.12,Fremantle,12.17,2026,GF,Ty Gallop,9,8,1,0,88
 2026-09-26,14:30,M.C.G.,Brisbane Lions,14.12,Fremantle,12.17,2026,GF,Will Ashcroft,31,19,12,0,83
 2026-09-26,14:30,M.C.G.,Brisbane Lions,14.12,Fremantle,12.17,2026,GF,Zac Bailey,20,13,7,1,81
-2026-09-26,14:30,M.C.G.,Brisbane Lions,14.12,Fremantle,12.17,2026,GF,,16,9,7,3,76
 2026-09-26,14:30,M.C.G.,Fremantle,12.17,Brisbane Lions,14.12,2026,GF,Alex Pearce,2,1,1,0,49
 2026-09-26,14:30,M.C.G.,Fremantle,12.17,Brisbane Lions,14.12,2026,GF,Andrew Brayshaw,16,9,7,0,81
 2026-09-26,14:30,M.C.G.,Fremantle,12.17,Brisbane Lions,14.12,2026,GF,Caleb Serong,24,15,9,0,78
